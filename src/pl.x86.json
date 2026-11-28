@@ -1115,11 +1115,11 @@
 		{
 			"folder-name": "MultiReplace",
 			"display-name": "MultiReplace",
-			"version": "6.2.0.38",
+			"version": "6.3.0.39",
 			"npp-compatible-versions": "[8.5.4,]",
-			"id": "b7fc05155e3d81185b6c54eddf3f803d172411831e802fc961bf49f9cb23e1b4",
-			"repository": "https://github.com/daddel80/notepadpp-multireplace/releases/download/6.2.0.38/MultiReplace-v6.2.0.38-Win32.zip",
-			"description": "Multi-pattern search & replace across single or multiple files; reusable search & replace lists; CSV column operations (sort, delete, deduplicate); FlowTabs for visual column alignment; dockable search results; rectangular selection support; Lua/ExprTk formula engine with conditional and math logic.\r\n",
+			"id": "f62c8a15837a5859cf4b2b7816aa5470968a57a5338df1c0206ba1b996ced977",
+			"repository": "https://github.com/daddel80/notepadpp-multireplace/releases/download/6.3.0.39/MultiReplace-v6.3.0.39-Win32.zip",
+			"description": "Search and replace many terms at once, in the current file, all open files or entire folders. Lists can be saved for reuse, and each entry has its own options such as regex. Replacements can stay marked in the text, show the original text on hover and be reverted one by one. There is also a dockable results window, CSV column tools (sort, delete, deduplicate, FlowTabs alignment) and Lua or math formulas for calculated replacements.\r\n",
 			"author": "Thomas Knoefel",
 			"homepage": "https://github.com/daddel80/notepadpp-multireplace"
 		},
