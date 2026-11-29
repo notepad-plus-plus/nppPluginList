@@ -1480,6 +1480,16 @@
 			"homepage": "https://sourceforge.net/projects/npp-plugins/files/NppDocShare/"
 		},
 		{
+			"folder-name": "NppOmniMark",
+			"display-name": "NppOmniMark",
+			"version": "1.0.0",
+			"id": "1b2e967f8877047c6ce84b32c751802f662d7db650428c0ec647ae62d88a6fdb",
+			"repository": "https://github.com/Sacha1083/NppOmniMark/releases/download/v1.0.0/NppOmniMark-v1.0.0-x86.zip",
+			"description": "High-performance, 100% offline-first native docking Markdown, LaTeX (KaTeX), and Mermaid preview engine powered by Microsoft Edge WebView2.",
+			"author": "Carlos (@Sacha1083)",
+			"homepage": "https://github.com/Sacha1083/NppOmniMark"
+		},
+		{
 			"folder-name": "NppOpenAI",
 			"display-name": "NppOpenAI",
 			"version": "0.5.0.0",
