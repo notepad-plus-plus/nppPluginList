@@ -2291,6 +2291,16 @@
 			"homepage": "https://github.com/Krazal/WebEdit"
 		},
 		{
+			"folder-name": "WheelZoom",
+			"display-name": "WheelZoom",
+			"version": "1.0.5",
+			"id": "bb406939dc71112bd6f3a02a1326d369deea09f14769fad4a8dccecaabd01988",
+			"repository": "https://github.com/mindworker/NppWheelZoom/releases/download/v1.0.5/WheelZoom_1.0.5_x86.zip",
+			"description": "Prevents accidental font size changes: if Ctrl is still held down (e.g. right after Ctrl+C / Ctrl+V) while turning the mouse wheel, the editor no longer zooms - Ctrl+Mouse wheel simply scrolls. Zoom with Alt+Mouse wheel instead.\r\nBoth behaviours can be toggled in the plugin menu. Menu in English or German, following the Notepad++ language.",
+			"author": "Mindworker",
+			"homepage": "https://github.com/mindworker/NppWheelZoom"
+		},
+		{
 			"folder-name": "WindowManager",
 			"display-name": "Window Manager",
 			"version": "1.2.2.0",
