@@ -2300,7 +2300,7 @@
 			"display-name": "TC Syslog Finder",
 			"version": "1.2.0",
 			"npp-compatible-versions": "[8.0,]",
-			"id": "728c7ece6a8302f13e43c5dfa3d1710d1e0976dd4cc1a0d1f520b1c8a6d65e44",
+			"id": "fbb9a01e251a19c8b624ae0f7ecbd9076112610f770d28b6bf7a637b3c1a02bc",
 			"repository": "https://github.com/bsagarzazu/npp-tc-syslog-finder/releases/download/v1.2.0/TCSyslogFinder_v1.2.0_x64.zip",
 			"description": "Instantly find and open the latest Teamcenter syslog in Notepad++.",
 			"author": "bsagarzazu",
