@@ -265,7 +265,7 @@
 			"repository": "https://github.com/dasu88/NPPColorPicker/releases/download/v1.0.1/NPPColorPicker-1.0.1-x64.zip",
 			"description": "A native Win32 Notepad++ plugin that provides hover previews of HTML hexadecimal color codes in documents and lets users click to select a color and insert it back into the code.",
 			"author": "dasu88",
-			"homepage": "https://github.com//NPPColorPicker"
+			"homepage": "https://github.com/dasu88/NPPColorPicker"
 		},
 		{
 			"folder-name": "ColumnsPlusPlus",
