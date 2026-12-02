@@ -783,9 +783,9 @@
 		{
 			"folder-name": "InputSequence",
 			"display-name": "Input Sequence",
-			"version": "1.5.2.0",
-			"id": "701f0b4ddc9cd48668c21bbafa84ca99a3df99e48b2284093d182a643d434c8b",
-			"repository": "https://github.com/dasu88/NPPInputSequence/releases/download/v1.5.2/NotepadPlusPlusInputSequence-1.5.2-win32.zip",
+			"version": "1.5.3.0",
+			"id": "eab4d989b5e589c4d44d526bbe32b76c50bebbf3496042c155672d02bba6f245",
+			"repository": "https://github.com/dasu88/NPPInputSequence/releases/download/v1.5.3/NotepadPlusPlusInputSequence-1.5.3-win32.zip",
 			"description": "This plugin is a helper tool for Notepad++, inspired by the functionality of https://github.com/tomoki1207/vscode-input-sequence, providing similar capabilities within Notepad++.",
 			"author": "dasu88",
 			"homepage": "https://github.com/dasu88/NPPInputSequence"
