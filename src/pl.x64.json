@@ -1276,6 +1276,17 @@
 			"homepage": "https://sourceforge.net/projects/locationnav/"
 		},
 		{
+			"folder-name": "NoRemoteReopen",
+			"display-name": "No Remote Reopen",
+			"version": "1.1.0",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "b0ed25d0262594d9eba6372fc180ed079b75615dd73b72cce471c05c48ea41bf",
+			"repository": "https://github.com/mhkang25/NoRemoteReopen/releases/download/v1.1.0/NoRemoteReopen_v1.1.0_x64.zip",
+			"description": "Removes files on network drives and UNC paths from the saved session on exit, so Notepad++ starts without waiting for unreachable computers. Removed files are added to the recent files list; network files with unsaved changes stay in the session.",
+			"author": "mhkang25",
+			"homepage": "https://github.com/mhkang25/NoRemoteReopen"
+		},
+		{
 			"folder-name": "NppBplistPlugin",
 			"display-name": "Notepad++ bplist plugin",
 			"version": "3.0.0.0",
