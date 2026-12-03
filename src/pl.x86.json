@@ -372,6 +372,17 @@
 			"homepage": "https://datamodder.com/utils/file-tools"
 		},
 		{
+			"folder-name": "DocxReader",
+			"display-name": "DocxReader",
+			"version": "1.1.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "6ba14eb65e1e41b77395e9f880839073a9a300db0ce16ef162fca29c7b93aef9",
+			"repository": "https://github.com/imaxxero/DocxReader/releases/download/v1.1.2/DocxReader-1.1.2-x86-plugins-admin.zip",
+			"description": "Open local Word DOCX files as read-only text in Notepad++. Export plain text or Markdown. Works offline without Microsoft Word.",
+			"author": "imaxxero",
+			"homepage": "https://github.com/imaxxero/DocxReader"
+		},
+		{
 			"folder-name": "PersianKit",
 			"display-name": "PersianKit - RTL & Vazirmatn (Persian)",
 			"version": "1.3.1",
