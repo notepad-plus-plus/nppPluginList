@@ -402,6 +402,17 @@
 			"homepage": "https://github.com/pablo-code14/NppCrossCheck"
 		},
 		{
+			"folder-name": "NppDOOM",
+			"display-name": "NppDOOM",
+			"version": "0.1.3",
+			"npp-compatible-versions": "[8.4.8,]",
+			"id": "ce5b81e4583b7d2661619b55cdf19bcfdef113ea752c74d91f67595d8e42fccc",
+			"repository": "https://github.com/xorespesp/NppDOOM/releases/download/v0.1.3/NppDOOM_plugin_arm64.zip",
+			"description": "Play DOOM in a document tab, drawn as text.\r\nStart it from Plugins > NppDOOM > Run DOOM. Switching to another tab pauses it, in case someone walks by.\r\nOut of the box it plays Freedoom, a free DOOM-compatible game. Add your own DOOM.WAD or DOOM2.WAD to play the original.\r\nHave fun!",
+			"author": "MJ Kim",
+			"homepage": "https://github.com/xorespesp/NppDOOM"
+		},
+		{
 			"folder-name": "NppExport",
 			"display-name": "NppExport",
 			"version": "0.4.0.0",
