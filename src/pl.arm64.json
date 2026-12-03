@@ -344,6 +344,17 @@
 			"homepage": "https://github.com/shriprem/NestedDSV"
 		},
 		{
+			"folder-name": "NoRemoteReopen",
+			"display-name": "No Remote Reopen",
+			"version": "1.2.0",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "beacacedcce913ef3cb52dbe1a5a8919bbfdd36ea98ef3238f37ca4d4ec7cb35",
+			"repository": "https://github.com/mhkang25/NoRemoteReopen/releases/download/v1.2.0/NoRemoteReopen_v1.2.0_arm64.zip",
+			"description": "Removes files on network drives and UNC paths from the saved session on exit, so Notepad++ starts without waiting for unreachable computers. Removed files are added to the recent files list; network files with unsaved changes stay in the session.",
+			"author": "mhkang25",
+			"homepage": "https://github.com/mhkang25/NoRemoteReopen"
+		},
+		{
 			"folder-name": "NppBplistPlugin",
 			"display-name": "Notepad++ bplist plugin",
 			"version": "3.0.0.0",

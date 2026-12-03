@@ -1186,10 +1186,10 @@
 		{
 			"folder-name": "NoRemoteReopen",
 			"display-name": "No Remote Reopen",
-			"version": "1.1.0",
+			"version": "1.2.0",
 			"npp-compatible-versions": "[8.7,]",
-			"id": "b9c5aece3e4f61676adfc56bb977f8f2b0ef29fc327014f9a2707738e71449f7",
-			"repository": "https://github.com/mhkang25/NoRemoteReopen/releases/download/v1.1.0/NoRemoteReopen_v1.1.0_x86.zip",
+			"id": "5aebef1a89f70943f100ed9daf2ae3985e1770947ff98a149e921f596d86e562",
+			"repository": "https://github.com/mhkang25/NoRemoteReopen/releases/download/v1.2.0/NoRemoteReopen_v1.2.0_x86.zip",
 			"description": "Removes files on network drives and UNC paths from the saved session on exit, so Notepad++ starts without waiting for unreachable computers. Removed files are added to the recent files list; network files with unsaved changes stay in the session.",
 			"author": "mhkang25",
 			"homepage": "https://github.com/mhkang25/NoRemoteReopen"
