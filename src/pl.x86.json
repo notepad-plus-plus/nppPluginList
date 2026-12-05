@@ -1348,6 +1348,17 @@
 			"homepage": "https://github.com/chcg/nppcrypt"
 		},
 		{
+			"folder-name": "NppDOOM",
+			"display-name": "NppDOOM",
+			"version": "0.1.3",
+			"npp-compatible-versions": "[8.4.8,]",
+			"id": "aba457be64ae0eebba2cae0c5af10936927826276fa77c0b07198279c0acee2b",
+			"repository": "https://github.com/xorespesp/NppDOOM/releases/download/v0.1.3/NppDOOM_plugin_x86.zip",
+			"description": "Play DOOM in a document tab, drawn as text.\r\nStart it from Plugins > NppDOOM > Run DOOM. Switching to another tab pauses it, in case someone walks by.\r\nOut of the box it plays Freedoom, a free DOOM-compatible game. Add your own DOOM.WAD or DOOM2.WAD to play the original.\r\nHave fun!",
+			"author": "MJ Kim",
+			"homepage": "https://github.com/xorespesp/NppDOOM"
+		},
+		{
 			"folder-name": "NppESPHome",
 			"display-name": "NppESPHome",
 			"version": "1.0.26",
