@@ -1979,9 +1979,9 @@
 		{
 			"folder-name": "RandomValuesNppPlugin",
 			"display-name": "Random Values",
-			"version": "0.3",
-			"id": "7d9c76ad7904de3ca9eed87c3b7dd83e35e14034769be9100e044b24b380b135",
-			"repository": "https://github.com/BdR76/RandomValuesNPP/releases/download/0.3/RandomValuesNppPlugin_x64.zip",
+			"version": "0.4",
+			"id": "428191ac54d61983da8f992bb2965f231e18fe7051c51215a22143fd32676761",
+			"repository": "https://github.com/BdR76/RandomValuesNPP/releases/download/0.4/RandomValuesNppPlugin_x64.zip",
 			"description": "Random values generator for passwords or test data. Generate single value string, int, decimal, datetime, guid or csv, xml, json, sql.",
 			"author": "Bas de Reuver",
 			"homepage": "https://github.com/BdR76/RandomValuesNPP/"
