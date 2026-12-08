@@ -2110,6 +2110,17 @@
 			"homepage": "https://github.com/shriprem/StayAwake_NPP_Plugin"
 		},
 		{
+			"folder-name": "StrikeLines",
+			"display-name": "StrikeLines",
+			"version": "2.0.0",
+			"npp-compatible-versions": "[8.3,]",
+			"id": "f5b06a32511429533ba1fcded30c2b1406142e3dea3b8a6d768ee96fbafa6325",
+			"repository": "https://github.com/dariusoh/StrikeLines/releases/download/v2.0.0/StrikeLines-2.0.0-x86.zip",
+			"description": "A clickable column left of the text strikes a line through (red line, grey text); click again to clear it. With several lines selected (a block, Ctrl pieces or an Alt column) one click toggles them all; the Toggle Strike command does the same from the keyboard. Strikes are kept per file, follow their lines as you edit, and come back after a restart. For to-do lists, checklists and notes.",
+			"author": "dariusoh",
+			"homepage": "https://github.com/dariusoh/StrikeLines"
+		},
+		{
 			"folder-name": "SurroundSelection",
 			"display-name": "SurroundSelection",
 			"version": "1.4.1",
