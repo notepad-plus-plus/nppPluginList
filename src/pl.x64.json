@@ -345,6 +345,16 @@
 			"homepage": "https://github.com/Pascal-Krenckel/CompressedFileViewer"
 		},
 		{
+			"folder-name": "Critters",
+			"display-name": "Critters",
+			"version": "1.0.0.0",
+			"id": "3e80e0695c581fbd206437196a3c55fe3ac9455a99d7a2134ef4ab1119b22cc8",
+			"repository": "https://github.com/Erryb95/notepadpp-critters/releases/download/v1.0.0.0/Critters-1.0.0.0-x64.zip",
+			"description": "Little animals that live on your code, just for fun: a spider made of letters, a sprite spider, a cat that knocks letters off the lines, ants that carry words away, typing sparks and pixel-art pets that follow the mouse. Purely visual: it never edits the document or moves the caret, and Esc puts everything to sleep. Includes a 10 second GIF recorder; you can add your own pets (sprite sheet + ini).",
+			"author": "Erryb95",
+			"homepage": "https://github.com/Erryb95/notepadpp-critters"
+		},
+		{
 			"folder-name": "CSScriptNpp",
 			"display-name": "CS-Script - C# Intellisense",
 			"version": "2.0.14.0",
