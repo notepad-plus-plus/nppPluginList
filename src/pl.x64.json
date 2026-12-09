@@ -1411,9 +1411,9 @@
 		{
 			"folder-name": "NppAIAssistant",
 			"display-name": "NppAIAssistant",
-			"version": "0.2.0.6",
-			"id": "23B5051C584FE331C150D3361FC6FE4A23838CCDD33194F75A544776AC76B621",
-			"repository": "https://github.com/pingqLIN/NppAIAssistant/releases/download/v0.2.0.6/NppAIAssistant-0.2.0.6-x64.zip",
+			"version": "0.3.0.0",
+			"id": "2F2DB2F421452A17AD83B7CB547E41EA04EF7582BF1C666EA434A07D80AC6697",
+			"repository": "https://github.com/pingqLIN/NppAIAssistant/releases/download/v0.3.0.0/NppAIAssistant-0.3.0.0-x64.zip",
 			"description": "Lightweight AI assistant plugin for Notepad++ with visible prompts and single-turn behavior.",
 			"author": "pingqLIN",
 			"homepage": "https://github.com/pingqLIN/NppAIAssistant"
