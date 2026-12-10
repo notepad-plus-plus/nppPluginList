@@ -1506,10 +1506,10 @@
 		{
 			"folder-name": "NppFoldTail",
 			"display-name": "NppFoldTail",
-			"version": "0.12.0",
+			"version": "0.13.0",
 			"npp-compatible-versions": "[8.9.8.1,]",
-			"id": "5ceae6cf5bb6204a54bbfed40fd44ad456e9fc5a670d3fae25c09dcfb4e69a7c",
-			"repository": "https://github.com/seantw/NppFoldTail/releases/download/v0.12.0/NppFoldTail-0.12.0-x64.zip",
+			"id": "802821529bbdd74508ff7732e465799a770dabf8a9e42cc97765703dc21906b5",
+			"repository": "https://github.com/seantw/NppFoldTail/releases/download/v0.13.0/NppFoldTail-0.13.0-x64.zip",
 			"description": "A Notepad++ plugin for cleaner, more readable code folding.",
 			"author": "Sean Lin",
 			"homepage": "https://github.com/seantw/NppFoldTail"
