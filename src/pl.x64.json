@@ -1065,10 +1065,10 @@
 		{
 			"folder-name": "LogRAM.Npp",
 			"display-name": "LogRAM",
-			"version": "1.5.0",
+			"version": "1.6.3",
 			"npp-compatible-versions": "[8.9.8.1,]",
-			"id": "95d3b4304ae37d7ecce48583360e594d591fd1e93c63d7cd76bd1177c55e379a",
-			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/npp-1.5.0/LogRAM.Npp-1.5.0-x64-plugin-admin.zip",
+			"id": "7ad051d872e78bceea5b65f601b0c1f1219b2791ddd806a1ba40758023c446d3",
+			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/1.6.3/LogRAM.Npp-1.6.3-x64-plugin-admin.zip",
 			"description": "Read-only large-log viewer with an in-memory SIMD/multicore search engine. Automatically opens .log files in a two-pane source/results workspace without loading the full log into the NPP editor. Supports local and SSH remote Linux logs, UTF-8/GBK, regex and include/exclude queries, line pinning, secondary in-results find (Ctrl+F), live append, line navigation and result export. Includes the .NET 8 runtime; use x64 for multi-GB logs.",
 			"author": "HBZHSN",
 			"homepage": "https://github.com/HBZHSN/LogRAM"
