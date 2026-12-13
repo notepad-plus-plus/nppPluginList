@@ -140,6 +140,17 @@
 			"homepage": "https://github.com/superolmo/BigFiles"
 		},
 		{
+			"folder-name": "NppBlankLines",
+			"display-name": "Blank Lines",
+			"version": "1.0.0",
+			"npp-compatible-versions": "[8.9.6.4,]",
+			"id": "6968d47681c9a440692d4cddf4268e0a74b7f6ad0a22ff315741cf498e86b2b0",
+			"repository": "https://github.com/tedparkes/NppBlankLines/releases/download/v1.0.0/NppBlankLines.x86.zip",
+			"description": "This simple plugin opens new tabs with 30 blank lines by default. I've never liked starting with just one line, so I always end up holding down Enter to give myself some room. This plugin does that for me. You can change the line count in Settings.",
+			"author": "tedparkes",
+			"homepage": "https://github.com/tedparkes/NppBlankLines"
+		},
+		{
 			"folder-name": "BookmarksDook",
 			"display-name": "Bookmarks@Dook",
 			"version": "4.1.2",

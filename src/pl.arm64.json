@@ -24,6 +24,17 @@
 			"homepage": "https://github.com/francostellari/NppPlugins"
 		},
 		{
+			"folder-name": "NppBlankLines",
+			"display-name": "Blank Lines",
+			"version": "1.0.0",
+			"npp-compatible-versions": "[8.9.6.4,]",
+			"id": "a6cb6cc24e3af1039b5d9613a0f5705f8bba89e9409994f51bfa39ab71ca8372",
+			"repository": "https://github.com/tedparkes/NppBlankLines/releases/download/v1.0.0/NppBlankLines.arm64.zip",
+			"description": "This simple plugin opens new tabs with 30 blank lines by default. I've never liked starting with just one line, so I always end up holding down Enter to give myself some room. This plugin does that for me. You can change the line count in Settings.",
+			"author": "tedparkes",
+			"homepage": "https://github.com/tedparkes/NppBlankLines"
+		},
+		{
 			"folder-name": "NppChineseConverter",
 			"display-name": "Chinese Converter",
 			"version": "1.0.3",
