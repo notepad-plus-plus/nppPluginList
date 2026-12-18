@@ -762,11 +762,11 @@
 		{
 			"folder-name": "HTMLTag_unicode",
 			"display-name": "HTML Tag",
-			"version": "1.6.1.0",
+			"version": "1.6.2.0",
 			"npp-compatible-versions": "[7.7,]",
 			"old-versions-compatibility": "[,1.1][,7.6.6]",
-			"id": "1d4fb8d05d14837620af8efa9314beb999ee99ab6760d0d3ea511afcab489808",
-			"repository": "https://github.com/rdipardo/nppHTMLTag/releases/download/v1.6.1/HTMLTag_v1.6.1.zip",
+			"id": "ceb9691c99666220f7bc1f7dbafb3b16634fe2e72f50055da04c0ba44d1d8660",
+			"repository": "https://github.com/rdipardo/nppHTMLTag/releases/download/v1.6.2/HTMLTag_v1.6.2.zip",
 			"description": "Provides three core functions:\r\n- HTML and XML tag jumping, like the built-in brace matching and selection\r\n of tags and/or contents.\r\n- HTML entity encoding/decoding (example: é to &eacute;)\r\n- JS character encoding/decoding (example: é to \\u00E9)",
 			"author": "Martijn Coppoolse",
 			"homepage": "https://github.com/rdipardo/nppHTMLTag"
