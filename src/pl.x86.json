@@ -2154,10 +2154,10 @@
 		{
 			"folder-name": "SvelteLexer",
 			"display-name": "Svelte",
-			"version": "0.4.0",
+			"version": "0.4.1",
 			"npp-compatible-versions": "[8.4,]",
-			"id": "4b61148db946bc402108ebca8cf8a7074e232ac1c70ed675b167c1325487312a",
-			"repository": "https://github.com/Razluhk/svelteplugin/releases/download/v0.4.0/SvelteLexer_x86.zip",
+			"id": "0ed376d79fe42c8f0faf5f36d0012eaf7ec40fe4cb8a1b0e866978725221d6e0",
+			"repository": "https://github.com/Razluhk/svelteplugin/releases/download/v0.4.1/SvelteLexer_x86.zip",
 			"description": "Syntax highlighting and folding for Svelte components (.svelte). Markup, Svelte blocks and expressions, the JavaScript/TypeScript of <script> and the CSS of <style> are each colored by their own rules. Light and dark colors.",
 			"author": "Razluhk",
 			"homepage": "https://github.com/Razluhk/svelteplugin"
