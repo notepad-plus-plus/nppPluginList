@@ -1609,9 +1609,9 @@
 		{
 			"folder-name": "NppTextFX",
 			"display-name": "NppTextFX2",
-			"version": "2.0.3",
-			"id": "5be04785db0945c5f4eeebdd9468531ddbb5ac29834473e86c404aa4fc4fabc6",
-			"repository": "https://github.com/rainman74/NPPTextFX2/releases/download/2.0.3/NppTextFX2.2.0.3.x86.zip",
+			"version": "3.0.0",
+			"id": "0c1b80f6c9d87e69482ee944bb2d30889e2cf58f997d4fad3ed3a543f9bf5552",
+			"repository": "https://github.com/rainman74/NPPTextFX2/releases/download/3.0.0/NppTextFX2.3.0.0.x86.zip",
 			"description": "TextFX2 is a Notepad++ plugin which performs a variety of common conversions on selected text.",
 			"author": "Karlheinz Graf",
 			"homepage": "https://github.com/rainman74/NPPTextFX2"
