@@ -682,6 +682,17 @@
 			"homepage": "https://github.com/dariusoh/StrikeLines"
 		},
 		{
+			"folder-name": "SvelteLexer",
+			"display-name": "Svelte",
+			"version": "0.4.1",
+			"npp-compatible-versions": "[8.4,]",
+			"id": "53cb98157da1c52b1eda4151ecf30013e4868570c4cd7049915bab700608458b",
+			"repository": "https://github.com/Razluhk/svelteplugin/releases/download/v0.4.1/SvelteLexer_arm64.zip",
+			"description": "Syntax highlighting and folding for Svelte components (.svelte). Markup, Svelte blocks and expressions, the JavaScript/TypeScript of <script> and the CSS of <style> are each colored by their own rules. Light and dark colors.",
+			"author": "Razluhk",
+			"homepage": "https://github.com/Razluhk/svelteplugin"
+		},
+		{
 			"folder-name": "TakeNotes",
 			"display-name": "TakeNotes",
 			"version": "1.2.7.0",

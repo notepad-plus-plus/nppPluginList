@@ -2348,6 +2348,17 @@
 			"homepage": "https://github.com/dail8859/SurroundSelection"
 		},
 		{
+			"folder-name": "SvelteLexer",
+			"display-name": "Svelte",
+			"version": "0.4.1",
+			"npp-compatible-versions": "[8.4,]",
+			"id": "f4d822d59e53ec3f93856f5ac8c4ba8e6bd2bf5efa7be354b828026d48aade75",
+			"repository": "https://github.com/Razluhk/svelteplugin/releases/download/v0.4.1/SvelteLexer_x64.zip",
+			"description": "Syntax highlighting and folding for Svelte components (.svelte). Markup, Svelte blocks and expressions, the JavaScript/TypeScript of <script> and the CSS of <style> are each colored by their own rules. Light and dark colors.",
+			"author": "Razluhk",
+			"homepage": "https://github.com/Razluhk/svelteplugin"
+		},
+		{
 			"folder-name": "TagLEET",
 			"display-name": "TagLEET",
 			"npp-compatible-versions": "[,8.2.1]",
