@@ -1485,9 +1485,9 @@
 		{
 			"folder-name": "NppESPHome",
 			"display-name": "NppESPHome",
-			"version": "1.0.26",
-			"id": "38c11337063f57b3e67bc88f397ecf00bdc76e41b93a04263d600d0cac95ef21",
-			"repository": "https://github.com/atiburzi/NppESPHome-Plugin/releases/download/v1.0.26/NppESPHome_x64.zip",
+			"version": "1.3.65.9",
+			"id": "94e217e70eae901496c30800ea25b88886a065d5e76c21daa749f8940784c9ae",
+			"repository": "https://github.com/atiburzi/NppESPHome-Plugin/releases/download/v1.3.65/NppESPHome_x64.zip",
 			"description": "Plugin to directly interact with ESPHome and easily manage related projects workflows in Windows environment.",
 			"author": "Andrea Tiburzi",
 			"homepage": "https://github.com/atiburzi/NppESPHome-Plugin"
