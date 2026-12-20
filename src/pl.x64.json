@@ -456,16 +456,6 @@
 			"homepage": "https://datamodder.com/utils/file-tools"
 		},
 		{
-			"folder-name": "PersianKit",
-			"display-name": "PersianKit - RTL & Vazirmatn (Persian)",
-			"version": "1.3.1",
-			"id": "26e0243ac1f1305caa7a3e443f9e182a2791dfee55420dfb561dff75fb0682cd",
-			"repository": "https://github.com/ahmadkhanloo/npp-persian-kit/releases/download/v1.3.1/PersianKit_x64.zip",
-			"description": "Right-to-left (RTL) text direction and the Vazirmatn font for Persian/Farsi documents.\r\n- Persian mode: RTL + Vazirmatn in one command\r\n- Toggle RTL/LTR per document (default Alt+Shift+R)\r\n- Auto Persian mode for .md/.txt files, remembered in NppPersianKit.ini\r\n- Needs DirectWrite off (Preferences > MISC) and UTF-8 documents; the plugin warns if not",
-			"author": "Mohammad Ahmadkhanloo",
-			"homepage": "https://github.com/ahmadkhanloo/npp-persian-kit"
-		},
-		{
 			"folder-name": "QueryFiles",
 			"display-name": "Datamodder Query Files",
 			"version": "1.3.1.4",
@@ -948,6 +938,17 @@
 			"homepage": "https://github.com/davidsover/nppJSFunctionViewer"
 		},
 		{
+			"folder-name": "JsonStringConverter",
+			"display-name": "JSON String Converter",
+			"version": "1.0.0.0",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "92229735a5efdb06f736bde3921b0a709c065b55955e0b58905811907f2cf266",
+			"repository": "https://github.com/meysam-mahdavirad/JsonStringConverter/releases/download/v1.0.0.0/JsonStringConverter_v1.0.0.0_x64.zip",
+			"description": "Converts an escaped JSON string (e.g. \"{\\\"a\\\":1}\") into formatted JSON. Handles strings with or without surrounding quotes and double-escaped strings. Also pretty-prints, minifies and escapes JSON. Works on the selection or the whole document. Shortcut: Ctrl+Alt+Shift+J.",
+			"author": "Meysam Mahdavirad",
+			"homepage": "https://github.com/meysam-mahdavirad/JsonStringConverter"
+		},
+		{
 			"folder-name": "JsonTools",
 			"display-name": "JSON Tools",
 			"version": "8.6",
@@ -1106,7 +1107,6 @@
 			"author": "Justin Dailey",
 			"homepage": "https://github.com/dail8859/LuaScript"
 		},
-
 		{
 			"folder-name": "MahiMarkD++",
 			"display-name": "MahiMarkD++",
@@ -1211,6 +1211,17 @@
 			"description": "Copy lines from multiple files into one.",
 			"author": "G. Singh",
 			"homepage": "https://github.com/gurikbal/Merge-files-in-one"
+		},
+		{
+			"folder-name": "MermaidViewer",
+			"display-name": "Mermaid Viewer",
+			"version": "1.1.0",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "6c1a9f0c3593791fb66e3c32b3b767e9a58594ee06fcd9711f39b27a9d28ed17",
+			"repository": "https://github.com/Lithe-Lab/MermaidViewerNpp/releases/download/v1.1.0/MermaidViewerForNPP_v1.1.0_x64.zip",
+			"description": "[Requires .NET Framework 4.8.1]\r\n\r\nThis plugin renders Markdown files and Mermaid diagrams.\r\nMermaid diagrams must be enclosed in a mermaid code block.\r\n\r\nInitial rendering may take some time when the plugin starts.",
+			"author": "Lithe-Lab",
+			"homepage": "https://github.com/Lithe-Lab/MermaidViewerNpp"
 		},
 		{
 			"folder-name": "mimeTools",
@@ -1557,6 +1568,17 @@
 			"homepage": "https://github.com/seantw/NppFoldTail"
 		},
 		{
+			"folder-name": "NppFormatter",
+			"display-name": "NppFormatter",
+			"version": "0.4.0",
+			"npp-compatible-versions": "[8.9.6,]",
+			"id": "31a8b1da03e06463e5e2ccf8dceb9af9473cce722c9499b8a3a18c6d4dd506d4",
+			"repository": "https://github.com/oiltea94/npp-formatter/releases/download/v0.4.0/NppFormatter-0.4.0-x64-plugin-admin.zip",
+			"description": "Format with Prettier, Python with Ruff, or C/C++ with clang-format and project configuration. Optional Java, XML, PHP, SQL, Properties, TOML and Shell packages. Includes environment checks. Install clang-format for C/C++, Ruff for Python, or Node.js, Prettier and optional packages for Prettier languages.",
+			"author": "OILTEA",
+			"homepage": "https://github.com/oiltea94/npp-formatter"
+		},
+		{
 			"folder-name": "NppFTP",
 			"display-name": "NppFTP",
 			"version": "0.29.15",
@@ -1841,17 +1863,6 @@
 			"homepage": "https://sites.google.com/view/nppvoiceplugin"
 		},
 		{
-			"folder-name": "NppXmlTree",
-			"display-name": "XML Tree",
-			"version": "1.1.0",
-			"npp-compatible-versions": "[8.0,]",
-			"id": "3ab4ac60859f19a47e52bf7e72bc381a84dcf8dd5793ac132de0c863b54637ac",
-			"repository": "https://github.com/FalcoNefasto/npp-xml-tree/releases/download/v1.1.0/NppXmlTree-x64.zip",
-			"description": "A tree panel for XML documents in Notepad++, replicating the XML tree workflow of FOXE. Elements and attributes on the left, kept in step with the text: click a row to jump to it, rename, delete, duplicate or add children and attributes from the tree (each edit a single Ctrl+Z), character references both ways, and a well-formedness check that lists what is not closed with its line number.",
-			"author": "FalcoNefasto",
-			"homepage": "https://github.com/FalcoNefasto/npp-xml-tree"
-		},
-		{
 			"folder-name": "NppZenHankaku",
 			"display-name": "NppZenHankaku",
 			"version": "1.0.0",
@@ -1924,6 +1935,16 @@
 			"description": "View and edit Papyrus Script files used by Bethesda games with syntax highlighting, function and block folding, hyperlinks to referenced scripts, keywords matching, plus compilation support with anonymized output and error list view.",
 			"author": "blu3mania",
 			"homepage": "https://github.com/blu3mania/npp-papyrus"
+		},
+		{
+			"folder-name": "PersianKit",
+			"display-name": "PersianKit - RTL & Vazirmatn (Persian)",
+			"version": "1.3.1",
+			"id": "26e0243ac1f1305caa7a3e443f9e182a2791dfee55420dfb561dff75fb0682cd",
+			"repository": "https://github.com/ahmadkhanloo/npp-persian-kit/releases/download/v1.3.1/PersianKit_x64.zip",
+			"description": "Right-to-left (RTL) text direction and the Vazirmatn font for Persian/Farsi documents.\r\n- Persian mode: RTL + Vazirmatn in one command\r\n- Toggle RTL/LTR per document (default Alt+Shift+R)\r\n- Auto Persian mode for .md/.txt files, remembered in NppPersianKit.ini\r\n- Needs DirectWrite off (Preferences > MISC) and UTF-8 documents; the plugin warns if not",
+			"author": "Mohammad Ahmadkhanloo",
+			"homepage": "https://github.com/ahmadkhanloo/npp-persian-kit"
 		},
 		{
 			"folder-name": "PipeHat",
@@ -2602,6 +2623,17 @@
 			"homepage": "https://github.com/morbac/xmltools"
 		},
 		{
+			"folder-name": "NppXmlTree",
+			"display-name": "XML Tree",
+			"version": "1.1.0",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "3ab4ac60859f19a47e52bf7e72bc381a84dcf8dd5793ac132de0c863b54637ac",
+			"repository": "https://github.com/FalcoNefasto/npp-xml-tree/releases/download/v1.1.0/NppXmlTree-x64.zip",
+			"description": "A tree panel for XML documents in Notepad++, replicating the XML tree workflow of FOXE. Elements and attributes on the left, kept in step with the text: click a row to jump to it, rename, delete, duplicate or add children and attributes from the tree (each edit a single Ctrl+Z), character references both ways, and a well-formedness check that lists what is not closed with its line number.",
+			"author": "FalcoNefasto",
+			"homepage": "https://github.com/FalcoNefasto/npp-xml-tree"
+		},
+		{
 			"folder-name": "xsvViewer",
 			"display-name": "xsvViewer++",
 			"version": "1.0.1.0",
@@ -2612,28 +2644,6 @@
 			"author": "Markus Galhuber",
 			"homepage": "https://github.com/mgalhu/xsvViewer"
 		},
-		{
-			"folder-name": "MermaidViewer",
-			"display-name": "Mermaid Viewer",
-			"version": "1.1.0",
-			"npp-compatible-versions": "[8.7,]",
-			"id": "6c1a9f0c3593791fb66e3c32b3b767e9a58594ee06fcd9711f39b27a9d28ed17",
-			"repository": "https://github.com/Lithe-Lab/MermaidViewerNpp/releases/download/v1.1.0/MermaidViewerForNPP_v1.1.0_x64.zip",
-			"description": "[Requires .NET Framework 4.8.1]\r\n\r\nThis plugin renders Markdown files and Mermaid diagrams.\r\nMermaid diagrams must be enclosed in a mermaid code block.\r\n\r\nInitial rendering may take some time when the plugin starts.",
-			"author": "Lithe-Lab",
-			"homepage": "https://github.com/Lithe-Lab/MermaidViewerNpp"
-		},
-		{
-			"folder-name": "NppFormatter",
-			"display-name": "NppFormatter",
-			"version": "0.4.0",
-			"npp-compatible-versions": "[8.9.6,]",
-			"id": "31a8b1da03e06463e5e2ccf8dceb9af9473cce722c9499b8a3a18c6d4dd506d4",
-			"repository": "https://github.com/oiltea94/npp-formatter/releases/download/v0.4.0/NppFormatter-0.4.0-x64-plugin-admin.zip",
-			"description": "Format with Prettier, Python with Ruff, or C/C++ with clang-format and project configuration. Optional Java, XML, PHP, SQL, Properties, TOML and Shell packages. Includes environment checks. Install clang-format for C/C++, Ruff for Python, or Node.js, Prettier and optional packages for Prettier languages.",
-			"author": "OILTEA",
-			"homepage": "https://github.com/oiltea94/npp-formatter"
-    },
 		{
 			"folder-name": "YamlProperties",
 			"display-name": "YamlProperties",
@@ -2646,17 +2656,6 @@
 			"homepage": "https://github.com/oiltea94/npp-yaml-properties"
 		},
 		{
-			"folder-name": "JsonStringConverter",
-			"display-name": "JSON String Converter",
-			"version": "1.0.0.0",
-			"npp-compatible-versions": "[8.0,]",
-			"id": "92229735a5efdb06f736bde3921b0a709c065b55955e0b58905811907f2cf266",
-			"repository": "https://github.com/meysam-mahdavirad/JsonStringConverter/releases/download/v1.0.0.0/JsonStringConverter_v1.0.0.0_x64.zip",
-			"description": "Converts an escaped JSON string (e.g. \"{\\\"a\\\":1}\") into formatted JSON. Handles strings with or without surrounding quotes and double-escaped strings. Also pretty-prints, minifies and escapes JSON. Works on the selection or the whole document. Shortcut: Ctrl+Alt+Shift+J.",
-			"author": "Meysam Mahdavirad",
-			"homepage": "https://github.com/meysam-mahdavirad/JsonStringConverter"
-		},
-		{      
 			"folder-name": "YangTreeView",
 			"display-name": "YANG Tree View",
 			"version": "1.2.1",

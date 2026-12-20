@@ -383,27 +383,6 @@
 			"homepage": "https://datamodder.com/utils/file-tools"
 		},
 		{
-			"folder-name": "DocxReader",
-			"display-name": "DocxReader",
-			"version": "1.1.2.0",
-			"npp-compatible-versions": "[8.9.9.1,]",
-			"id": "6ba14eb65e1e41b77395e9f880839073a9a300db0ce16ef162fca29c7b93aef9",
-			"repository": "https://github.com/imaxxero/DocxReader/releases/download/v1.1.2/DocxReader-1.1.2-x86-plugins-admin.zip",
-			"description": "Open local Word DOCX files as read-only text in Notepad++. Export plain text or Markdown. Works offline without Microsoft Word.",
-			"author": "imaxxero",
-			"homepage": "https://github.com/imaxxero/DocxReader"
-		},
-		{
-			"folder-name": "PersianKit",
-			"display-name": "PersianKit - RTL & Vazirmatn (Persian)",
-			"version": "1.3.1",
-			"id": "13f9f28a479a9dc9e5623c4172669b69af2f41c4f4d58d560d59b0a11bbfef86",
-			"repository": "https://github.com/ahmadkhanloo/npp-persian-kit/releases/download/v1.3.1/PersianKit_x86.zip",
-			"description": "Right-to-left (RTL) text direction and the Vazirmatn font for Persian/Farsi documents.\r\n- Persian mode: RTL + Vazirmatn in one command\r\n- Toggle RTL/LTR per document (default Alt+Shift+R)\r\n- Auto Persian mode for .md/.txt files, remembered in NppPersianKit.ini\r\n- Needs DirectWrite off (Preferences > MISC) and UTF-8 documents; the plugin warns if not",
-			"author": "Mohammad Ahmadkhanloo",
-			"homepage": "https://github.com/ahmadkhanloo/npp-persian-kit"
-		},
-		{
 			"folder-name": "QueryFiles",
 			"display-name": "Datamodder Query Files",
 			"version": "1.3.1.4",
@@ -457,6 +436,17 @@
 			"description": "Shows in discord the file that is currently being edited in Notepad++.",
 			"author": "Zukaritasu",
 			"homepage": "https://github.com/Zukaritasu/notepadpp_rpc"
+		},
+		{
+			"folder-name": "DocxReader",
+			"display-name": "DocxReader",
+			"version": "1.1.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "6ba14eb65e1e41b77395e9f880839073a9a300db0ce16ef162fca29c7b93aef9",
+			"repository": "https://github.com/imaxxero/DocxReader/releases/download/v1.1.2/DocxReader-1.1.2-x86-plugins-admin.zip",
+			"description": "Open local Word DOCX files as read-only text in Notepad++. Export plain text or Markdown. Works offline without Microsoft Word.",
+			"author": "imaxxero",
+			"homepage": "https://github.com/imaxxero/DocxReader"
 		},
 		{
 			"folder-name": "ColorPicker",
@@ -861,6 +851,17 @@
 			"description": "Allows running JSLint (The JavaScript Code Quality Tool) against open JavaScript files (more about JSLint at https://www.jslint.com/help.html).",
 			"author": "Martin Vladic",
 			"homepage": "https://sourceforge.net/projects/jslintnpp/"
+		},
+		{
+			"folder-name": "JsonStringConverter",
+			"display-name": "JSON String Converter",
+			"version": "1.0.0.0",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "60c212b7bd95900bc95fb645f94afb2d2944a1b8a9c29afd5cc21b87f166ae30",
+			"repository": "https://github.com/meysam-mahdavirad/JsonStringConverter/releases/download/v1.0.0.0/JsonStringConverter_v1.0.0.0_x86.zip",
+			"description": "Converts an escaped JSON string (e.g. \"{\\\"a\\\":1}\") into formatted JSON. Handles strings with or without surrounding quotes and double-escaped strings. Also pretty-prints, minifies and escapes JSON. Works on the selection or the whole document. Shortcut: Ctrl+Alt+Shift+J.",
+			"author": "Meysam Mahdavirad",
+			"homepage": "https://github.com/meysam-mahdavirad/JsonStringConverter"
 		},
 		{
 			"folder-name": "JsonTools",
@@ -1328,16 +1329,6 @@
 			"homepage": "https://github.com/vladk1973/npp.connections"
 		},
 		{
-			"folder-name": "NppAutoIndent",
-			"display-name": "NppAutoIndent",
-			"version": "1.2.0.0",
-			"id": "22cd5ef26c777727e8c7c8b56e1e00e509737bfb3e6a57dddc37b2739419210a",
-			"repository": "https://downloads.sourceforge.net/sourceforge/npp-plugins/NppAutoIndent_1_2_dll.zip",
-			"description": "Smart indentation for C-style languages, such as C/C++, PHP, and Java. There is NO support for HTML/XML and such, maybe later, tag matching is much more difficult to implement.",
-			"author": "Harrybharry",
-			"homepage": "https://sourceforge.net/projects/npp-plugins/files/NppAutoIndent/"
-		},
-		{
 			"folder-name": "NppAStyle",
 			"display-name": "NppAStyle",
 			"version": "1.1.0",
@@ -1346,6 +1337,16 @@
 			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
 			"author": "Andreas Reichart (original: YWX)",
 			"homepage": "https://github.com/andreasreichart/NppAStyle"
+		},
+		{
+			"folder-name": "NppAutoIndent",
+			"display-name": "NppAutoIndent",
+			"version": "1.2.0.0",
+			"id": "22cd5ef26c777727e8c7c8b56e1e00e509737bfb3e6a57dddc37b2739419210a",
+			"repository": "https://downloads.sourceforge.net/sourceforge/npp-plugins/NppAutoIndent_1_2_dll.zip",
+			"description": "Smart indentation for C-style languages, such as C/C++, PHP, and Java. There is NO support for HTML/XML and such, maybe later, tag matching is much more difficult to implement.",
+			"author": "Harrybharry",
+			"homepage": "https://sourceforge.net/projects/npp-plugins/files/NppAutoIndent/"
 		},
 		{
 			"folder-name": "NppCalc",
@@ -1439,6 +1440,17 @@
 			"description": "Favorites plugin.\r\nNotepad++ does not come with favorites. This is a simple solution to that problem.",
 			"author": "Helder Sepulveda",
 			"homepage": "https://github.com/heldersepu/nppfavorites"
+		},
+		{
+			"folder-name": "NppFormatter",
+			"display-name": "NppFormatter",
+			"version": "0.4.0",
+			"npp-compatible-versions": "[8.9.6,]",
+			"id": "bbf61ab0cf015c96a3c6731b55a3924826c91a7724cef78b835b03575d0dac8c",
+			"repository": "https://github.com/oiltea94/npp-formatter/releases/download/v0.4.0/NppFormatter-0.4.0-x86-plugin-admin.zip",
+			"description": "Format with Prettier, Python with Ruff, or C/C++ with clang-format and project configuration. Optional Java, XML, PHP, SQL, Properties, TOML and Shell packages. Includes environment checks. Install clang-format for C/C++, Ruff for Python, or Node.js, Prettier and optional packages for Prettier languages.",
+			"author": "OILTEA",
+			"homepage": "https://github.com/oiltea94/npp-formatter"
 		},
 		{
 			"folder-name": "NppFTP",
@@ -1710,6 +1722,16 @@
 			"description": "View and edit Papyrus Script files used by Bethesda games with syntax highlighting, function and block folding, hyperlinks to referenced scripts, keywords matching, plus compilation support with anonymized output and error list view.",
 			"author": "blu3mania",
 			"homepage": "https://github.com/blu3mania/npp-papyrus"
+		},
+		{
+			"folder-name": "PersianKit",
+			"display-name": "PersianKit - RTL & Vazirmatn (Persian)",
+			"version": "1.3.1",
+			"id": "13f9f28a479a9dc9e5623c4172669b69af2f41c4f4d58d560d59b0a11bbfef86",
+			"repository": "https://github.com/ahmadkhanloo/npp-persian-kit/releases/download/v1.3.1/PersianKit_x86.zip",
+			"description": "Right-to-left (RTL) text direction and the Vazirmatn font for Persian/Farsi documents.\r\n- Persian mode: RTL + Vazirmatn in one command\r\n- Toggle RTL/LTR per document (default Alt+Shift+R)\r\n- Auto Persian mode for .md/.txt files, remembered in NppPersianKit.ini\r\n- Needs DirectWrite off (Preferences > MISC) and UTF-8 documents; the plugin warns if not",
+			"author": "Mohammad Ahmadkhanloo",
+			"homepage": "https://github.com/ahmadkhanloo/npp-persian-kit"
 		},
 		{
 			"folder-name": "PipeHat",
@@ -2115,7 +2137,7 @@
 			"display-name": "SQLinForm",
 			"version": "26.11.22.1",
 			"id": "3c3ce58ac2109144506dd89994faaebbb1a7a0442c64563f0efc22d455c51c3c",
-            "repository": "https://www.sqlinform.com/npp/SQLinFormNpp_261122.zip",
+			"repository": "https://www.sqlinform.com/npp/SQLinFormNpp_261122.zip",
 			"description": "Formats and Analyzes plain SQL, SQL embedded in program code, SQL snippets, and SQL statements with syntax errors.\r\nHas a powerful code folding feature and formats your SQL as you Type. Supports all major DB like Oracle, DB2, SQL Server, Teradata, Netezza, MySQL, Sybase, MS Access, etc. Incorporates its own multi-DB parser engine. No additional software required.",
 			"author": "Guido Thelen",
 			"homepage": "https://www.sqlinform.com"
@@ -2437,6 +2459,17 @@
 			"homepage": "https://github.com/morbac/xmltools"
 		},
 		{
+			"folder-name": "NppXmlTree",
+			"display-name": "XML Tree",
+			"version": "1.1.0",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "71136bd414daa47d3ed9aadeff17b8311f520ef063aec240f4db1cf0921a8ae9",
+			"repository": "https://github.com/FalcoNefasto/npp-xml-tree/releases/download/v1.1.0/NppXmlTree-x86.zip",
+			"description": "A tree panel for XML documents in Notepad++, replicating the XML tree workflow of FOXE. Elements and attributes on the left, kept in step with the text: click a row to jump to it, rename, delete, duplicate or add children and attributes from the tree (each edit a single Ctrl+Z), character references both ways, and a well-formedness check that lists what is not closed with its line number.",
+			"author": "FalcoNefasto",
+			"homepage": "https://github.com/FalcoNefasto/npp-xml-tree"
+		},
+		{
 			"folder-name": "XPatherizerNPP",
 			"display-name": "XPatherizerNPP",
 			"version": "2.10",
@@ -2445,27 +2478,6 @@
 			"description": "Analyze multiple XPath queries with reverse lookup.\r\nFeatures:\r\nAnalyze multiple XPath queries with one keypress.\r\nAbility to only search on selected text.\r\nAbility to Auto Search as you type your xPath queries.\r\nReverse lookup from results.\r\nBeautify XML documents.\r\nSaved queries for files left open in NPP.\r\nCan save and load XML files with XPath queries into a single file.\r\nSelect multiple results nodes for exporting.\r\nExport results to new XML file.\r\nRemove results from the XML document.\r\nCan display information about Attributes on the Parent node results.",
 			"author": "bguenthner",
 			"homepage": "https://code.google.com/p/xpatherizernpp/"
-		},
-		{
-			"folder-name": "ZenCoding-Python",
-			"display-name": "Zen Coding - Python",
-			"version": "0.7.0.1",
-			"id": "a781ee5c76ebc543b412a41e024c2d96f9a6edcae591f27868e190a48bc7bba6",
-			"repository": "https://downloads.sourceforge.net/project/npppythonscript/ZenCoding-Python/ZenCoding-Python-0.7.0.1a.zip",
-			"description": "Implementation of the Zen Coding method by Sergey Chikuyonok. Expand HTML, CSS, XML, XSLT and XSD from abbreviations\ntr#head1.header&gt;td*2 becomes &lt;tr id=\"head1\" class=\"header\"&gt;\n &lt;td&gt;&lt;/td&gt;\n &lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\nUses the Python Script plugin.",
-			"author": "Dave Brotherstone",
-			"homepage": "https://github.com/bruderstein/ZenCoding-Python"
-		},
-		{
-			"folder-name": "NppFormatter",
-			"display-name": "NppFormatter",
-			"version": "0.4.0",
-			"npp-compatible-versions": "[8.9.6,]",
-			"id": "bbf61ab0cf015c96a3c6731b55a3924826c91a7724cef78b835b03575d0dac8c",
-			"repository": "https://github.com/oiltea94/npp-formatter/releases/download/v0.4.0/NppFormatter-0.4.0-x86-plugin-admin.zip",
-			"description": "Format with Prettier, Python with Ruff, or C/C++ with clang-format and project configuration. Optional Java, XML, PHP, SQL, Properties, TOML and Shell packages. Includes environment checks. Install clang-format for C/C++, Ruff for Python, or Node.js, Prettier and optional packages for Prettier languages.",
-			"author": "OILTEA",
-			"homepage": "https://github.com/oiltea94/npp-formatter"
 		},
 		{
 			"folder-name": "YamlProperties",
@@ -2479,17 +2491,6 @@
 			"homepage": "https://github.com/oiltea94/npp-yaml-properties"
 		},
 		{
-			"folder-name": "JsonStringConverter",
-			"display-name": "JSON String Converter",
-			"version": "1.0.0.0",
-			"npp-compatible-versions": "[8.0,]",
-			"id": "60c212b7bd95900bc95fb645f94afb2d2944a1b8a9c29afd5cc21b87f166ae30",
-			"repository": "https://github.com/meysam-mahdavirad/JsonStringConverter/releases/download/v1.0.0.0/JsonStringConverter_v1.0.0.0_x86.zip",
-			"description": "Converts an escaped JSON string (e.g. \"{\\\"a\\\":1}\") into formatted JSON. Handles strings with or without surrounding quotes and double-escaped strings. Also pretty-prints, minifies and escapes JSON. Works on the selection or the whole document. Shortcut: Ctrl+Alt+Shift+J.",
-			"author": "Meysam Mahdavirad",
-			"homepage": "https://github.com/meysam-mahdavirad/JsonStringConverter"
- 		},
-		{
 			"folder-name": "YangTreeView",
 			"display-name": "YANG Tree View",
 			"version": "1.2.1",
@@ -2501,15 +2502,14 @@
 			"homepage": "https://github.com/rogersacchelli/YangTreeView"
 		},
 		{
-			"folder-name": "NppXmlTree",
-			"display-name": "XML Tree",
-			"version": "1.1.0",
-			"npp-compatible-versions": "[8.0,]",
-			"id": "71136bd414daa47d3ed9aadeff17b8311f520ef063aec240f4db1cf0921a8ae9",
-			"repository": "https://github.com/FalcoNefasto/npp-xml-tree/releases/download/v1.1.0/NppXmlTree-x86.zip",
-			"description": "A tree panel for XML documents in Notepad++, replicating the XML tree workflow of FOXE. Elements and attributes on the left, kept in step with the text: click a row to jump to it, rename, delete, duplicate or add children and attributes from the tree (each edit a single Ctrl+Z), character references both ways, and a well-formedness check that lists what is not closed with its line number.",
-			"author": "FalcoNefasto",
-			"homepage": "https://github.com/FalcoNefasto/npp-xml-tree"
+			"folder-name": "ZenCoding-Python",
+			"display-name": "Zen Coding - Python",
+			"version": "0.7.0.1",
+			"id": "a781ee5c76ebc543b412a41e024c2d96f9a6edcae591f27868e190a48bc7bba6",
+			"repository": "https://downloads.sourceforge.net/project/npppythonscript/ZenCoding-Python/ZenCoding-Python-0.7.0.1a.zip",
+			"description": "Implementation of the Zen Coding method by Sergey Chikuyonok. Expand HTML, CSS, XML, XSLT and XSD from abbreviations\ntr#head1.header&gt;td*2 becomes &lt;tr id=\"head1\" class=\"header\"&gt;\n &lt;td&gt;&lt;/td&gt;\n &lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\nUses the Python Script plugin.",
+			"author": "Dave Brotherstone",
+			"homepage": "https://github.com/bruderstein/ZenCoding-Python"
 		}
 	]
 }
