@@ -1058,7 +1058,7 @@
 			"display-name": "Live Syntax Checker",
 			"version": "1.0.0",
 			"id": "68982e6875c4ac326c9b12b0b78cba99a6c21cd211c54e587f974a748303db4b",
-			"repository": "https://github.com/DAFPlayer2016/Notepad-Live-Syntax-Checker/releases/tag/v1.0.0",
+			"repository": "https://github.com/DAFPlayer2016/Notepad-Live-Syntax-Checker/releases/download/v1.0.0/LiveSyntaxChecker-v1.0.0-x64.zip",
 			"description": "Real-time blood-red squiggly underline for unknown identifiers and typos across built-in Notepad++ languages.",
 			"author": "DAFPlayer2016",
 			"homepage": "https://github.com/DAFPlayer2016/Notepad-Live-Syntax-Checker/"
