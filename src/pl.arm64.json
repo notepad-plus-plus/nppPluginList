@@ -423,6 +423,16 @@
 			"homepage": "https://github.com/npp-plugins/converter/"
 		},
 		{
+			"folder-name": "NppAStyle",
+			"display-name": "NppAStyle",
+			"version": "1.1.1",
+			"id": "8905071bbae8d1ed6042a5cf909fcad0f7a23a9891b957f582636555c4537c02",
+			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.1/NppAStyle-v1.1.1-ARM64.zip",
+			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
+			"author": "Andreas Reichart (original: YWX)",
+			"homepage": "https://github.com/andreasreichart/NppAStyle"
+		},
+		{
 			"folder-name": "NppCrossCheck",
 			"display-name": "NppCrossCheck",
 			"version": "1.3.0.0",
