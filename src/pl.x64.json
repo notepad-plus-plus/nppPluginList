@@ -2665,6 +2665,17 @@
 			"description": "Interactive, collapsible tree view of YANG modules (RFC 6020/7950) in a docked panel (WebView2) or your browser: containers, lists, choices, groupings inlined across imports and submodules, search, schema paths, types/keys/config badges, jump to source. NETCONF request builder (get, get-config, edit-config, rpc, action) for the selected node. Also installs YANG syntax highlighting. Native DLL, no Python needed.",
 			"author": "Roger Sacchelli",
 			"homepage": "https://github.com/rogersacchelli/YangTreeView"
+		},
+		{
+			"folder-name": "YesMarkdown",
+			"display-name": "YesMarkdown",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.4.1,]",
+			"id": "b97aa38967364c2545c21d94cc0246f77fd369aef700f7a399213307238cc195",
+			"repository": "https://github.com/woodlyer/YesMarkdown/releases/download/v1.0.1/YesMarkdown-1.0.1.0-x64.zip",
+			"description": "Modern offline-first Markdown preview and export plugin powered by WebView2, Markdig, bundled KaTeX math, and bundled Mermaid diagrams. Previews unsaved and extensionless files out of the box, supports local/relative/Base64/remote images, rich Ctrl+C and one-click code/image/formula copy (LaTeX & Word MathML), and exports to HTML (including self-contained Base64 HTML), Word (.docx with editable OMML equations or formulas-as-images), and PDF.",
+			"author": "woodlyer",
+			"homepage": "https://github.com/woodlyer/YesMarkdown"
 		}
 	]
 }
