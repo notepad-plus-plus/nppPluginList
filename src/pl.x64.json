@@ -1464,9 +1464,9 @@
 		{
 			"folder-name": "NppAStyle",
 			"display-name": "NppAStyle",
-			"version": "1.1.0",
-			"id": "a1f1327569b43c0f7ff73b5e3f6cf0734dba7b6ba69977bdd406ffc2d5196fa8",
-			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.0/NppAStyle-v1.1.0-x64.zip",
+			"version": "1.1.2",
+			"id": "77be5563b3603b20f65e846c419108d8fcf2003c3fb774f337a0ef5605be5f76",
+			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.2/NppAStyle-v1.1.2-x64.zip",
 			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
 			"author": "Andreas Reichart (original: YWX)",
 			"homepage": "https://github.com/andreasreichart/NppAStyle"
