@@ -1132,9 +1132,9 @@
 		{
 			"folder-name": "NppMarkdownFeatures",
 			"display-name": "Markdown Features",
-			"version": "1.1.0",
-			"id": "6d2c039f9ed263f8dd513edba060414b2ac1d4a76e84d4e91e6656c64185d690",
-			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.1.0/NppMarkdownFeatures-v1.1.0-win-x64.zip",
+			"version": "1.1.1",
+			"id": "5cf2c2f4c28c9c610c4d7c261d5b1eaac1388dbf0e1b83f47224ed7fadf1ca2b",
+			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.1.1/NppMarkdownFeatures-v1.1.1-win-x64.zip",
 			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nAll-in-one Markdown plugin: rendered GitHub-flavored view with Mermaid diagrams and scroll sync, document outline panel, smart list and table editing, formatting commands, link tools and link checking, HTML export and copy, TOC generation, document cleanup, and live word count in the status bar.",
 			"author": "0langa",
 			"homepage": "https://github.com/0langa/npp-markdown-features"
