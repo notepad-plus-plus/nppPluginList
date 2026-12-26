@@ -4,6 +4,17 @@
 	"arch": "32",
 	"npp-plugins": [
 		{
+			"folder-name": "DictionarySearch",
+			"display-name": "Dictionary Search",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.6.5,]",
+			"id": "2bca9b76c9ea158e7153379a2037a2d320c35e2969a08df77ca7f01a7c277c35",
+			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x86.zip",
+			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
+			"author": "Froliki-NN",
+			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
+		},
+		{
 			"folder-name": "3P",
 			"display-name": "3P - Progress Programmers Pal",
 			"version": "1.8.8",
