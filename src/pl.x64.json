@@ -1183,6 +1183,17 @@
 			"homepage": "https://github.com/rsalinger/NotepadPlusPlus-Markdown"
 		},
 		{
+			"folder-name": "MarkdownSeek",
+			"display-name": "MarkdownSeek",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.4.1,]",
+			"id": "a7e025700a552bc0baa4a360ba5f6e7a93ff743ead61564b4dbc344603e2e3f1",
+			"repository": "https://github.com/tawool83/MarkdownSeek/releases/download/v1.0.1/MarkdownSeek_1.0.1_x64.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nMarkdown preview with scroll sync, light/dark themes and HTML/PDF export, plus a search panel for a work folder: find documents by words, or by meaning with a local embedding model (Ollama, optional; documents stay on this PC). Korean and English UI.",
+			"author": "tawool83",
+			"homepage": "https://github.com/tawool83/MarkdownSeek"
+		},
+		{
 			"folder-name": "MarkLens",
 			"display-name": "MarkLens",
 			"version": "0.1.2",
