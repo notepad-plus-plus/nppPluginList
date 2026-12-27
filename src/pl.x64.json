@@ -1,8 +1,30 @@
 {
 	"name": "npp-pluginList",
-	"version": "2.0",
+	"version": "2.1",
 	"arch": "64",
 	"npp-plugins": [
+		{
+			"folder-name": "DictionarySearch",
+			"display-name": "Dictionary Search",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "b52e575c29cc269bfe58cde0d10da27c0cecda80fdbda6bc314e5ab60be18f04",
+			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x64.zip",
+			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
+			"author": "Froliki-NN",
+			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
+		},
+		{
+			"folder-name": "JavaExecutor",
+			"display-name": "Java Executor",
+			"version": "1.0.2",
+			"npp-compatible-versions": "[8.4.3,]",
+			"id": "9013c842bcb13a454e3adfdf0c449b727bf019e5771377692c4697d4c2e15674",
+			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.2/JavaExecutor-v1.0.2-x64.zip",
+			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
+			"author": "its-xths",
+			"homepage": "https://github.com/its-xths/java-executor"
+		},
 		{
 			"folder-name": "3P",
 			"display-name": "3P - Progress Programmers Pal",
@@ -154,6 +176,17 @@
 			"homepage": "https://github.com/superolmo/BigFiles"
 		},
 		{
+			"folder-name": "NppBlankLines",
+			"display-name": "Blank Lines",
+			"version": "1.0.0",
+			"npp-compatible-versions": "[8.9.6.4,]",
+			"id": "12761d63d1b014323cee312479705371b13d4dccb648b5ca5d7f4ad0c7a72625",
+			"repository": "https://github.com/tedparkes/NppBlankLines/releases/download/v1.0.0/NppBlankLines.x64.zip",
+			"description": "This simple plugin opens new tabs with 30 blank lines by default. I've never liked starting with just one line, so I always end up holding down Enter to give myself some room. This plugin does that for me. You can change the line count in Settings.",
+			"author": "tedparkes",
+			"homepage": "https://github.com/tedparkes/NppBlankLines"
+		},
+		{
 			"folder-name": "BlitzSearch",
 			"display-name": "Blitz Search",
 			"version": "1.0.0.6",
@@ -270,9 +303,9 @@
 		{
 			"folder-name": "ColumnsPlusPlus",
 			"display-name": "Columns++",
-			"version": "1.3.3",
-			"id": "787feb79155f95799c1cea2215c79421de37f0f4013a7803d5c38cbcf925c496",
-			"repository": "https://github.com/Coises/ColumnsPlusPlus/releases/download/v1.3.3/ColumnsPlusPlus-1.3.3-x64.zip",
+			"version": "1.3.4",
+			"id": "e79b4ed5bb7819c2c6e2ffadc33bad4db2a6c38821dc63ac060b8c9b218e5974",
+			"repository": "https://github.com/Coises/ColumnsPlusPlus/releases/download/v1.3.4/ColumnsPlusPlus-1.3.4-x64.zip",
 			"description": "Offers features for working with text and data arranged in columns, including an implementation of elastic tabstops, enhanced searching and sorting, column alignment and numeric calulations.",
 			"author": "Randall Joseph Fellmy",
 			"homepage": "https://github.com/Coises/ColumnsPlusPlus",
@@ -312,25 +345,13 @@
 			"homepage": "https://sourceforge.net/projects/kered13-notepad-plugins/"
 		},
 		{
-			"folder-name": "ComparePlugin",
-			"display-name": "Compare",
-			"version": "2.0.2",
-			"npp-compatible-versions": "[8.3,]",
-			"old-versions-compatibility": "[,2.0.1][7.7,8.2.1]",
-			"id": "4151fbc9778047991cf4b900363d846bda5b0d1783e5fed9eb77e4c8253ba315",
-			"repository": "https://github.com/pnedev/compare-plugin/releases/download/v2.0.2/ComparePlugin_v2.0.2_X64.zip",
-			"description": "Shows the differences between 2 files (side by side).",
-			"author": "Ty Landercasper, Jean-Sebastien Leroy, Pavel Nedev",
-			"homepage": "https://github.com/pnedev/compare-plugin"
-		},
-		{
 			"folder-name": "ComparePlus",
 			"display-name": "ComparePlus",
-			"version": "3.0.0",
+			"version": "3.1.0",
 			"npp-compatible-versions": "[8.4.7,]",
 			"old-versions-compatibility": "[,1.0.0][8.4.2,8.4.6]",
-			"id": "ed6256afcddca5715d81c48d3d1d2f35f4533cfa238320cb21d9d69ce86b5572",
-			"repository": "https://github.com/pnedev/comparePlus/releases/download/cp_3.0.0/ComparePlus_cp_3.0.0_x64.zip",
+			"id": "d94b93f9fd09b7780caaa800bc1797ce8a151d6f6462ef7fd9129b70a0c4465b",
+			"repository": "https://github.com/pnedev/comparePlus/releases/download/cp_3.1.0/ComparePlus_cp_3.1.0_x64.zip",
 			"description": "Advanced compare tool based on the well-known Compare-plugin by Ty Landercasper and Jean-Sebastien Leroy.",
 			"author": "Pavel Nedev",
 			"homepage": "https://github.com/pnedev/comparePlus"
@@ -357,6 +378,16 @@
 			"homepage": "https://github.com/Pascal-Krenckel/CompressedFileViewer"
 		},
 		{
+			"folder-name": "Critters",
+			"display-name": "Critters",
+			"version": "1.0.0.0",
+			"id": "3e80e0695c581fbd206437196a3c55fe3ac9455a99d7a2134ef4ab1119b22cc8",
+			"repository": "https://github.com/Erryb95/notepadpp-critters/releases/download/v1.0.0.0/Critters-1.0.0.0-x64.zip",
+			"description": "Little animals that live on your code, just for fun: a spider made of letters, a sprite spider, a cat that knocks letters off the lines, ants that carry words away, typing sparks and pixel-art pets that follow the mouse. Purely visual: it never edits the document or moves the caret, and Esc puts everything to sleep. Includes a 10 second GIF recorder; you can add your own pets (sprite sheet + ini).",
+			"author": "Erryb95",
+			"homepage": "https://github.com/Erryb95/notepadpp-critters"
+		},
+		{
 			"folder-name": "CSScriptNpp",
 			"display-name": "CS-Script - C# Intellisense",
 			"version": "2.0.14.0",
@@ -371,11 +402,11 @@
 		{
 			"folder-name": "CSVLint",
 			"display-name": "CSV Lint",
-			"version": "0.4.9",
+			"version": "0.4.9.1",
 			"npp-compatible-versions": "[8.4,]",
 			"old-versions-compatibility": "[,0.4.5.1][,8.3.3]",
-			"id": "7335ded4a7b9ce320b5641e916e161ec01a29277014a894abb3fdaebf9cc3af1",
-			"repository": "https://github.com/BdR76/CSVLint/releases/download/0.4.9/CSVLint_x64.zip",
+			"id": "7f262e3a2399a930b39df85c5ce118d80b1d6ba6aac4168eeb2b5bce034c4d36",
+			"repository": "https://github.com/BdR76/CSVLint/releases/download/0.4.9.1/CSVLint_x64.zip",
 			"description": "Syntax highlighting and quality control for csv and fixed width data, detect column and datatypes, convert datetime/decimal format, sql, xml",
 			"author": "Bas de Reuver",
 			"homepage": "https://github.com/BdR76/CSVLint/"
@@ -491,6 +522,17 @@
 			"homepage": "https://github.com/rdipardo/dbgpPlugin"
 		},
 		{
+			"folder-name": "deckcheck",
+			"display-name": "deckcheck",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.9,]",
+			"id": "0f46940de5f5c8a8082767bc1d5b185f3b9c392b5c35fa265c8f014f2980502f",
+			"repository": "https://github.com/chintan-dshel/deckcheck/releases/download/v0.2.0/deckcheck-npp-x64.zip",
+			"description": "Checks LS-DYNA keyword decks (.k, .key) for structural mistakes across the whole model and its includes: dangling references, duplicate ids, bad values, include problems. Squiggles on the field, a findings panel with jump to the field. The checking engine is bundled: no Python needed.",
+			"author": "Chintan Shelat",
+			"homepage": "https://github.com/chintan-dshel/deckcheck"
+		},
+		{
 			"folder-name": "DiscordRPC",
 			"display-name": "Discord Rich Presence",
 			"version": "2.1.711.1",
@@ -499,6 +541,17 @@
 			"description": "Shows in discord the file that is currently being edited in Notepad++.",
 			"author": "Zukaritasu",
 			"homepage": "https://github.com/Zukaritasu/notepadpp_rpc"
+		},
+		{
+			"folder-name": "DocxReader",
+			"display-name": "DocxReader",
+			"version": "1.1.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "9cd5b6281ee8fc3392cfeb26f4e4ddacc9652c2c4391ea7971af3a78482076cc",
+			"repository": "https://github.com/imaxxero/DocxReader/releases/download/v1.1.2/DocxReader-1.1.2-x64-plugins-admin.zip",
+			"description": "Open local Word DOCX files as read-only text in Notepad++. Export plain text or Markdown. Works offline without Microsoft Word.",
+			"author": "imaxxero",
+			"homepage": "https://github.com/imaxxero/DocxReader"
 		},
 		{
 			"folder-name": "DoxyIt",
@@ -594,6 +647,17 @@
 			"description": "A set of utilities for developing ERP integrations, includes XSL transformation and Workday API SOAP calls.",
 			"author": "Whitley Media",
 			"homepage": "https://github.com/swhitley/erphelper"
+		},
+		{
+			"folder-name": "exec++",
+			"display-name": "exec++",
+			"version": "0.5.0",
+			"npp-compatible-versions": "[8.9.9,]",
+			"id": "dbe5a2d843193bb423512ca941e2825fc9bf51e9c7f46d10fbabc6ce4124809f",
+			"repository": "https://github.com/fernandocpaz/exec-/releases/download/v0.5.0/exec-plus-plus-v0.5.0-plugins-admin-x64.zip",
+			"description": "Run selected text in Windows PowerShell, PowerShell 7, Command Prompt, or WSL Bash. Shows live output, exit codes, command-labeled run history, and automatically formatted JSON in a docked pane.",
+			"author": "fernandocpaz",
+			"homepage": "https://github.com/fernandocpaz/exec-"
 		},
 		{
 			"folder-name": "Explorer",
@@ -803,11 +867,11 @@
 		{
 			"folder-name": "HTMLTag",
 			"display-name": "HTML Tag",
-			"version": "1.6.1.0",
+			"version": "1.6.2.0",
 			"npp-compatible-versions": "[8.3,]",
 			"old-versions-compatibility": "[,1.1][,8.2.1]",
-			"id": "32127f58479d106840a9790ed52296d62406e5715b63740ac96338d8ae8d515b",
-			"repository": "https://github.com/rdipardo/nppHTMLTag/releases/download/v1.6.1/HTMLTag_v1.6.1_x64.zip",
+			"id": "1ba9961b53be058de5dc44dbaf5021dba849c051f25ddf592fd3a4601b8f94c3",
+			"repository": "https://github.com/rdipardo/nppHTMLTag/releases/download/v1.6.2/HTMLTag_v1.6.2_x64.zip",
 			"description": "Provides three core functions:\r\n- HTML and XML tag jumping, like the built-in brace matching and selection\r\n of tags and/or contents.\r\n- HTML entity encoding/decoding (example: é to &eacute;)\r\n- JS character encoding/decoding (example: é to \\u00E9)",
 			"author": "Martijn Coppoolse",
 			"homepage": "https://github.com/rdipardo/nppHTMLTag"
@@ -846,9 +910,9 @@
 		{
 			"folder-name": "InputSequence",
 			"display-name": "Input Sequence",
-			"version": "1.5.2.0",
-			"id": "81c89b10bb5466d2b1c231e1572f1de5f95258e2ec4b3bb0f0893aee707b5b0b",
-			"repository": "https://github.com/dasu88/NPPInputSequence/releases/download/v1.5.2/NotepadPlusPlusInputSequence-1.5.2-win64.zip",
+			"version": "1.5.3.0",
+			"id": "e14d749f4b73eca484785911eb4a4cc92a488a69dbb13310bdf6b32d23fce771",
+			"repository": "https://github.com/dasu88/NPPInputSequence/releases/download/v1.5.3/NotepadPlusPlusInputSequence-1.5.3-win64.zip",
 			"description": "This plugin is a helper tool for Notepad++, inspired by the functionality of https://github.com/tomoki1207/vscode-input-sequence, providing similar capabilities within Notepad++.",
 			"author": "dasu88",
 			"homepage": "https://github.com/dasu88/NPPInputSequence"
@@ -896,6 +960,17 @@
 			"homepage": "https://github.com/davidsover/nppJSFunctionViewer"
 		},
 		{
+			"folder-name": "JsonStringConverter",
+			"display-name": "JSON String Converter",
+			"version": "1.0.0.0",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "92229735a5efdb06f736bde3921b0a709c065b55955e0b58905811907f2cf266",
+			"repository": "https://github.com/meysam-mahdavirad/JsonStringConverter/releases/download/v1.0.0.0/JsonStringConverter_v1.0.0.0_x64.zip",
+			"description": "Converts an escaped JSON string (e.g. \"{\\\"a\\\":1}\") into formatted JSON. Handles strings with or without surrounding quotes and double-escaped strings. Also pretty-prints, minifies and escapes JSON. Works on the selection or the whole document. Shortcut: Ctrl+Alt+Shift+J.",
+			"author": "Meysam Mahdavirad",
+			"homepage": "https://github.com/meysam-mahdavirad/JsonStringConverter"
+		},
+		{
 			"folder-name": "JsonTools",
 			"display-name": "JSON Tools",
 			"version": "8.6",
@@ -910,9 +985,9 @@
 		{
 			"folder-name": "NPPJSONViewer",
 			"display-name": "JSON Viewer",
-			"version": "2.2.0.0",
-			"id": "86573e79adc2aba3e4e07d73cd085641275f8b4eb20cc68519961f9a9bfee273",
-			"repository": "https://github.com/NPP-JSONViewer/JSON-Viewer/releases/download/v2.2.0.0/NppJSONViewer_x64_Release.zip",
+			"version": "2.2.1.0",
+			"id": "254ff8a225d09dca94694f7f20d12c431f62dd9b2add83f9356fc0fb089b1426",
+			"repository": "https://github.com/NPP-JSONViewer/JSON-Viewer/releases/download/v2.2.1.0/NppJSONViewer_x64_Release.zip",
 			"description": "JSON viewer that displays the selected JSON string in a tree view.",
 			"author": "Kapil Ratnani, Rajendra Singh",
 			"homepage": "https://github.com/NPP-JSONViewer/JSON-Viewer",
@@ -1002,6 +1077,16 @@
 			"homepage": "https://github.com/thosrtanner/notepad-pp-linter"
 		},
 		{
+			"folder-name": "LiveSyntaxChecker",
+			"display-name": "Live Syntax Checker",
+			"version": "1.0.0",
+			"id": "68982e6875c4ac326c9b12b0b78cba99a6c21cd211c54e587f974a748303db4b",
+			"repository": "https://github.com/DAFPlayer2016/Notepad-Live-Syntax-Checker/releases/download/v1.0.0/LiveSyntaxChecker-v1.0.0-x64.zip",
+			"description": "Real-time blood-red squiggly underline for unknown identifiers and typos across built-in Notepad++ languages.",
+			"author": "DAFPlayer2016",
+			"homepage": "https://github.com/DAFPlayer2016/Notepad-Live-Syntax-Checker/"
+		},
+		{
 			"folder-name": "LLMAssistant",
 			"display-name": "LLM Assistant",
 			"version": "1.2",
@@ -1024,11 +1109,11 @@
 		{
 			"folder-name": "LogRAM.Npp",
 			"display-name": "LogRAM",
-			"version": "1.3.4",
+			"version": "1.6.3",
 			"npp-compatible-versions": "[8.9.8.1,]",
-			"id": "063db05c86864b3ce8912c7263aeea714165150ec5730f2de340deffbfaeed97",
-			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/npp-1.3.4/LogRAM.Npp-1.3.4-x64-plugin-admin.zip",
-			"description": "Read-only large-log viewer with an in-memory SIMD/multicore search engine. Automatically opens .log files in a two-pane source/results workspace without loading the full log into the NPP editor. Supports UTF-8/GBK, regex and include/exclude queries, live append, line navigation and result export. Includes the .NET 8 runtime; use x64 for multi-GB logs.",
+			"id": "7ad051d872e78bceea5b65f601b0c1f1219b2791ddd806a1ba40758023c446d3",
+			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/1.6.3/LogRAM.Npp-1.6.3-x64-plugin-admin.zip",
+			"description": "Read-only large-log viewer with an in-memory SIMD/multicore search engine. Automatically opens .log files in a two-pane source/results workspace without loading the full log into the NPP editor. Supports local and SSH remote Linux logs, UTF-8/GBK, regex and include/exclude queries, line pinning, secondary in-results find (Ctrl+F), live append, line navigation and result export. Includes the .NET 8 runtime; use x64 for multi-GB logs.",
 			"author": "HBZHSN",
 			"homepage": "https://github.com/HBZHSN/LogRAM"
 		},
@@ -1058,10 +1143,10 @@
 		{
 			"folder-name": "NppMarkdownFeatures",
 			"display-name": "Markdown Features",
-			"version": "1.0.1",
-			"id": "85a329c7b99879b6f88582b6fa797bae1a814c5c19d961b958d7dcfa926b1dea",
-			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.0.1/NppMarkdownFeatures-v1.0.1-win-x64.zip",
-			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nAll-in-one Markdown plugin: rendered GitHub-flavored view with scroll sync, document outline panel, smart list and table editing, formatting commands, link tools and link checking, HTML export and copy, TOC generation, document cleanup, and live word count in the status bar.",
+			"version": "1.1.1",
+			"id": "5cf2c2f4c28c9c610c4d7c261d5b1eaac1388dbf0e1b83f47224ed7fadf1ca2b",
+			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.1.1/NppMarkdownFeatures-v1.1.1-win-x64.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nAll-in-one Markdown plugin: rendered GitHub-flavored view with Mermaid diagrams and scroll sync, document outline panel, smart list and table editing, formatting commands, link tools and link checking, HTML export and copy, TOC generation, document cleanup, and live word count in the status bar.",
 			"author": "0langa",
 			"homepage": "https://github.com/0langa/npp-markdown-features"
 		},
@@ -1078,10 +1163,10 @@
 		{
 			"folder-name": "MarkdownTableEditor",
 			"display-name": "Markdown Table Editor",
-			"version": "11.2.0",
+			"version": "11.3.0",
 			"npp-compatible-versions": "[8.3.1,]",
-			"id": "7b6b859a552a04f291834b8d63516f00be4cafc9cd0d5f5ec6106c5a2770a6ce",
-			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.2.0/MarkdownTableEditor-11.2.0-x64-pluginadmin.zip",
+			"id": "e23667dc9be37c177384e6afa6f4b6774173d3ca15a3e7ea5e567a9b5219d468",
+			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.3.0/MarkdownTableEditor-11.3.0-x64-pluginadmin.zip",
 			"description": "Edits Markdown pipe tables as aligned text. Align, fit width, narrow or widen columns, navigate, insert, delete, move and sort rows or columns, convert CSV/TSV blocks, and insert new tables from Notepad++.",
 			"author": "Kreout",
 			"homepage": "https://github.com/krotname/NppMarkdownTableEditor"
@@ -1109,14 +1194,15 @@
 			"homepage": "https://github.com/rsalinger/NotepadPlusPlus-Markdown"
 		},
 		{
-			"folder-name": "MarkdownViewerPlusPlus",
-			"display-name": "MarkdownViewer++",
-			"version": "0.8.2",
-			"id": "e343c52798d76ef91bba41821088cc3e199d475c7124571881b560b6a3ec4693",
-			"repository": "https://github.com/nea/MarkdownViewerPlusPlus/releases/download/0.8.2/MarkdownViewerPlusPlus-0.8.2-x64.zip",
-			"description": "View Markdown/CommonMark compliant text files rendered on-the-fly directly in Notepad++ in a docked panel.\r\nExport the rendered result as HTML or PDF and configure the file extensions to be rendered.",
-			"author": "nea",
-			"homepage": "https://nea.github.io/MarkdownViewerPlusPlus/"
+			"folder-name": "MarkdownSeek",
+			"display-name": "MarkdownSeek",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.4.1,]",
+			"id": "a7e025700a552bc0baa4a360ba5f6e7a93ff743ead61564b4dbc344603e2e3f1",
+			"repository": "https://github.com/tawool83/MarkdownSeek/releases/download/v1.0.1/MarkdownSeek_1.0.1_x64.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nMarkdown preview with scroll sync, light/dark themes and HTML/PDF export, plus a search panel for a work folder: find documents by words, or by meaning with a local embedding model (Ollama, optional; documents stay on this PC). Korean and English UI.",
+			"author": "tawool83",
+			"homepage": "https://github.com/tawool83/MarkdownSeek"
 		},
 		{
 			"folder-name": "MarkLens",
@@ -1128,6 +1214,16 @@
 			"description": "Fast Markdown preview with table of contents, jump-to-source highlighting and two-way scroll sync.",
 			"author": "Maarten Grassmid",
 			"homepage": "https://github.com/maarten-grassmid/marklens"
+		},
+		{
+			"folder-name": "mdnotepad",
+			"display-name": "MD Notepad",
+			"version": "1.0.1",
+			"id": "c50aff917a71a2d45a38b2e765137d553b28acce83ba0169fe62715d39009d4f",
+			"repository": "https://github.com/aideakit/mdnotepad/releases/download/v1.0.1/mdnotepad-1.0.1-x64-plugins-admin.zip",
+			"description": "Markdown preview panel next to the editor: GitHub style, Mermaid diagrams, dark theme, PDF export. Text can be edited in the preview too; the change goes into the Markdown source. Uses the Microsoft Edge WebView2 Runtime that is part of Windows 10/11.",
+			"author": "aideakit",
+			"homepage": "https://github.com/aideakit/mdnotepad"
 		},
 		{
 			"folder-name": "MenuIcons",
@@ -1148,6 +1244,17 @@
 			"description": "Copy lines from multiple files into one.",
 			"author": "G. Singh",
 			"homepage": "https://github.com/gurikbal/Merge-files-in-one"
+		},
+		{
+			"folder-name": "MermaidViewer",
+			"display-name": "Mermaid Viewer",
+			"version": "1.1.0",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "6c1a9f0c3593791fb66e3c32b3b767e9a58594ee06fcd9711f39b27a9d28ed17",
+			"repository": "https://github.com/Lithe-Lab/MermaidViewerNpp/releases/download/v1.1.0/MermaidViewerForNPP_v1.1.0_x64.zip",
+			"description": "[Requires .NET Framework 4.8.1]\r\n\r\nThis plugin renders Markdown files and Mermaid diagrams.\r\nMermaid diagrams must be enclosed in a mermaid code block.\r\n\r\nInitial rendering may take some time when the plugin starts.",
+			"author": "Lithe-Lab",
+			"homepage": "https://github.com/Lithe-Lab/MermaidViewerNpp"
 		},
 		{
 			"folder-name": "mimeTools",
@@ -1197,11 +1304,11 @@
 		{
 			"folder-name": "MultiReplace",
 			"display-name": "MultiReplace",
-			"version": "6.2.0.38",
+			"version": "6.3.0.39",
 			"npp-compatible-versions": "[8.5.4,]",
-			"id": "9844fd68c18723864f43d69206e00eadd8ad6a62b1cc0e3a2c4b19da53b6caac",
-			"repository": "https://github.com/daddel80/notepadpp-multireplace/releases/download/6.2.0.38/MultiReplace-v6.2.0.38-x64.zip",
-			"description": "Multi-pattern search & replace across single or multiple files; reusable search & replace lists; CSV column operations (sort, delete, deduplicate); FlowTabs for visual column alignment; dockable search results; rectangular selection support; Lua/ExprTk formula engine with conditional and math logic.\r\n",
+			"id": "122609ece36d3b921383c1da38241563376e65f43252b68465f77f4d1a555287",
+			"repository": "https://github.com/daddel80/notepadpp-multireplace/releases/download/6.3.0.39/MultiReplace-v6.3.0.39-x64.zip",
+			"description": "Search and replace many terms at once, in the current file, all open files or entire folders. Lists can be saved for reuse, and each entry has its own options such as regex. Replacements can stay marked in the text, show the original text on hover and be reverted one by one. There is also a dockable results window, CSV column tools (sort, delete, deduplicate, FlowTabs alignment) and Lua or math formulas for calculated replacements.\r\n",
 			"author": "Thomas Knoefel",
 			"homepage": "https://github.com/daddel80/notepadpp-multireplace"
 		},
@@ -1228,9 +1335,9 @@
 		{
 			"folder-name": "NavigateTo",
 			"display-name": "NavigateTo",
-			"version": "2.7.1.0",
-			"id": "dd969f02f5dc581e4caf043108624b59e00cae9d0cea912d683537e64ca8214e",
-			"repository": "https://github.com/young-developer/nppNavigateTo/releases/download/v2.7.1/NavigateTo_v2.7.1_v142_x64.zip",
+			"version": "2.10.0.0",
+			"id": "869b32d7f091c836c4077a4e34ab48c0c6b2bd7895adf27daed7a33047d26ca9",
+			"repository": "https://github.com/young-developer/nppNavigateTo/releases/download/v.2.10.0/NavigateTo_v.2.10.0_v142_x64.zip",
 			"description": "Do you have more then 10 open tabs? Then this plugin is for you.\r\nNew and efficient way to quickly navigate between tabs (files). Allows you to search for a symbol or filename, filepath by matching against a keyword you type, and get a real-time preview while going through the search results with the Shift key.\r\nAnd YES, you can uncheck the Multi-line option, in the Preferences &gt; General &gt; Tab Bar zone because you don’t need the multi-lines tab feature anymore :)\r\nAuthor: Oleksii Maryshchenko\r\nEmail: oleksii.maryshchenko@gmail.com \r\n Contributors: https://github.com/molsonkiko",
 			"author": "Oleksii Maryshchenko",
 			"homepage": "https://github.com/young-developer/nppNavigateTo"
@@ -1254,6 +1361,17 @@
 			"description": "Define 20 new file's initial text and have an inner web browser which can run current file.",
 			"author": "Austin Young",
 			"homepage": "https://sourceforge.net/projects/locationnav/"
+		},
+		{
+			"folder-name": "NoRemoteReopen",
+			"display-name": "No Remote Reopen",
+			"version": "1.2.0",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "ef534badcb12eaec0ae345b90a7cd1c35ab78564a0efa3c71af11d940d31e288",
+			"repository": "https://github.com/mhkang25/NoRemoteReopen/releases/download/v1.2.0/NoRemoteReopen_v1.2.0_x64.zip",
+			"description": "Removes files on network drives and UNC paths from the saved session on exit, so Notepad++ starts without waiting for unreachable computers. Removed files are added to the recent files list; network files with unsaved changes stay in the session.",
+			"author": "mhkang25",
+			"homepage": "https://github.com/mhkang25/NoRemoteReopen"
 		},
 		{
 			"folder-name": "NppBplistPlugin",
@@ -1369,12 +1487,22 @@
 		{
 			"folder-name": "NppAIAssistant",
 			"display-name": "NppAIAssistant",
-			"version": "0.2.0.6",
-			"id": "23B5051C584FE331C150D3361FC6FE4A23838CCDD33194F75A544776AC76B621",
-			"repository": "https://github.com/pingqLIN/NppAIAssistant/releases/download/v0.2.0.6/NppAIAssistant-0.2.0.6-x64.zip",
+			"version": "0.3.0.0",
+			"id": "2F2DB2F421452A17AD83B7CB547E41EA04EF7582BF1C666EA434A07D80AC6697",
+			"repository": "https://github.com/pingqLIN/NppAIAssistant/releases/download/v0.3.0.0/NppAIAssistant-0.3.0.0-x64.zip",
 			"description": "Lightweight AI assistant plugin for Notepad++ with visible prompts and single-turn behavior.",
 			"author": "pingqLIN",
 			"homepage": "https://github.com/pingqLIN/NppAIAssistant"
+		},
+		{
+			"folder-name": "NppAStyle",
+			"display-name": "NppAStyle",
+			"version": "1.1.2",
+			"id": "77be5563b3603b20f65e846c419108d8fcf2003c3fb774f337a0ef5605be5f76",
+			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.2/NppAStyle-v1.1.2-x64.zip",
+			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
+			"author": "Andreas Reichart (original: YWX)",
+			"homepage": "https://github.com/andreasreichart/NppAStyle"
 		},
 		{
 			"folder-name": "NppCrossCheck",
@@ -1399,11 +1527,22 @@
 			"homepage": "https://github.com/chcg/nppcrypt"
 		},
 		{
+			"folder-name": "NppDOOM",
+			"display-name": "NppDOOM",
+			"version": "0.1.3",
+			"npp-compatible-versions": "[8.4.8,]",
+			"id": "4032e6c856500be737039a9cb6cb1dce6a1b65e2b9b1253d37c52a8af108cf73",
+			"repository": "https://github.com/xorespesp/NppDOOM/releases/download/v0.1.3/NppDOOM_plugin_x64.zip",
+			"description": "Play DOOM in a document tab, drawn as text.\r\nStart it from Plugins > NppDOOM > Run DOOM. Switching to another tab pauses it, in case someone walks by.\r\nOut of the box it plays Freedoom, a free DOOM-compatible game. Add your own DOOM.WAD or DOOM2.WAD to play the original.\r\nHave fun!",
+			"author": "MJ Kim",
+			"homepage": "https://github.com/xorespesp/NppDOOM"
+		},
+		{
 			"folder-name": "NppESPHome",
 			"display-name": "NppESPHome",
-			"version": "1.0.26",
-			"id": "38c11337063f57b3e67bc88f397ecf00bdc76e41b93a04263d600d0cac95ef21",
-			"repository": "https://github.com/atiburzi/NppESPHome-Plugin/releases/download/v1.0.26/NppESPHome_x64.zip",
+			"version": "1.3.65.9",
+			"id": "94e217e70eae901496c30800ea25b88886a065d5e76c21daa749f8940784c9ae",
+			"repository": "https://github.com/atiburzi/NppESPHome-Plugin/releases/download/v1.3.65/NppESPHome_x64.zip",
 			"description": "Plugin to directly interact with ESPHome and easily manage related projects workflows in Windows environment.",
 			"author": "Andrea Tiburzi",
 			"homepage": "https://github.com/atiburzi/NppESPHome-Plugin"
@@ -1453,13 +1592,24 @@
 		{
 			"folder-name": "NppFoldTail",
 			"display-name": "NppFoldTail",
-			"version": "0.12.0",
+			"version": "0.14.0",
 			"npp-compatible-versions": "[8.9.8.1,]",
-			"id": "5ceae6cf5bb6204a54bbfed40fd44ad456e9fc5a670d3fae25c09dcfb4e69a7c",
-			"repository": "https://github.com/seantw/NppFoldTail/releases/download/v0.12.0/NppFoldTail-0.12.0-x64.zip",
+			"id": "06da21b7699c9758c6b5818002013d004fd5291abe4a0d8c9ac3069c2973022c",
+			"repository": "https://github.com/seantw/NppFoldTail/releases/download/v0.14.0/NppFoldTail-0.14.0-x64.zip",
 			"description": "A Notepad++ plugin for cleaner, more readable code folding.",
 			"author": "Sean Lin",
 			"homepage": "https://github.com/seantw/NppFoldTail"
+		},
+		{
+			"folder-name": "NppFormatter",
+			"display-name": "NppFormatter",
+			"version": "0.4.0",
+			"npp-compatible-versions": "[8.9.6,]",
+			"id": "31a8b1da03e06463e5e2ccf8dceb9af9473cce722c9499b8a3a18c6d4dd506d4",
+			"repository": "https://github.com/oiltea94/npp-formatter/releases/download/v0.4.0/NppFormatter-0.4.0-x64-plugin-admin.zip",
+			"description": "Format with Prettier, Python with Ruff, or C/C++ with clang-format and project configuration. Optional Java, XML, PHP, SQL, Properties, TOML and Shell packages. Includes environment checks. Install clang-format for C/C++, Ruff for Python, or Node.js, Prettier and optional packages for Prettier languages.",
+			"author": "OILTEA",
+			"homepage": "https://github.com/oiltea94/npp-formatter"
 		},
 		{
 			"folder-name": "NppFTP",
@@ -1565,6 +1715,16 @@
 			"homepage": "https://sourceforge.net/projects/npp-plugins/files/NppDocShare/"
 		},
 		{
+			"folder-name": "NppOmniMark",
+			"display-name": "NppOmniMark",
+			"version": "1.0.1",
+			"id": "a2082937fcb7e1a56dd5a2f7e51c2d5ab349f1136ff65d3b2d5ad786d42ef617",
+			"repository": "https://github.com/Sacha1083/NppOmniMark/releases/download/v1.0.1/NppOmniMark-v1.0.1-x64.zip",
+			"description": "High-performance, 100% offline-first native docking Markdown, LaTeX (KaTeX), and Mermaid preview engine powered by Microsoft Edge WebView2.",
+			"author": "Carlos (@Sacha1083)",
+			"homepage": "https://github.com/Sacha1083/NppOmniMark"
+		},
+		{
 			"folder-name": "NppOpenAI",
 			"display-name": "NppOpenAI",
 			"version": "0.5.0.0",
@@ -1584,6 +1744,17 @@
 			"description": "Allow to open Host file on Windows",
 			"author": "jejemorg",
 			"homepage": "https://github.com/jejemorg/NppPluginOpenHost/"
+		},
+		{
+			"folder-name": "NppPrintPreview",
+			"display-name": "NppPrintPreview",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "2489d62bb027e7ff89346741f097a8091b2c328aba48ae2e0170f19c896b3fc5",
+			"repository": "https://github.com/Denkikaiden/NppPrintPreview/releases/download/v1.0.1/NppPrintPreview_1.0.1_x64.zip",
+			"description": "Print preview for Notepad++. Opens when you choose Print in Notepad++ (can be turned off) and shows pages laid out exactly like Notepad++'s own Print (Ctrl+P), and lets you adjust the printer, paper, font, font size, colors and margins for printing without changing Notepad++'s settings. Also works together with MultiColumnPreview (MulCoPre).",
+			"author": "denkikaiden",
+			"homepage": "https://github.com/Denkikaiden/NppPrintPreview"
 		},
 		{
 			"folder-name": "NppQrCode64",
@@ -1651,9 +1822,9 @@
 		{
 			"folder-name": "NppTextFX",
 			"display-name": "NppTextFX2",
-			"version": "2.0.3",
-			"id": "4382c6499decb260ff00dcf2205d74d3c0582dc411696b32b0d14e55eb0b845d",
-			"repository": "https://github.com/rainman74/NPPTextFX2/releases/download/2.0.3/NppTextFX2.2.0.3.x64.zip",
+			"version": "3.0.0",
+			"id": "77d1bd1b95b8814f8e574f5a4c2fd2df8c76235706d7b08c7551851496f7f16a",
+			"repository": "https://github.com/rainman74/NPPTextFX2/releases/download/3.0.0/NppTextFX2.3.0.0.x64.zip",
 			"description": "TextFX2 is a Notepad++ plugin which performs a variety of common conversions on selected text.",
 			"author": "Karlheinz Graf",
 			"homepage": "https://github.com/rainman74/NPPTextFX2"
@@ -1799,6 +1970,27 @@
 			"homepage": "https://github.com/blu3mania/npp-papyrus"
 		},
 		{
+			"folder-name": "PersianKit",
+			"display-name": "PersianKit - RTL & Vazirmatn (Persian)",
+			"version": "1.3.1",
+			"id": "26e0243ac1f1305caa7a3e443f9e182a2791dfee55420dfb561dff75fb0682cd",
+			"repository": "https://github.com/ahmadkhanloo/npp-persian-kit/releases/download/v1.3.1/PersianKit_x64.zip",
+			"description": "Right-to-left (RTL) text direction and the Vazirmatn font for Persian/Farsi documents.\r\n- Persian mode: RTL + Vazirmatn in one command\r\n- Toggle RTL/LTR per document (default Alt+Shift+R)\r\n- Auto Persian mode for .md/.txt files, remembered in NppPersianKit.ini\r\n- Needs DirectWrite off (Preferences > MISC) and UTF-8 documents; the plugin warns if not",
+			"author": "Mohammad Ahmadkhanloo",
+			"homepage": "https://github.com/ahmadkhanloo/npp-persian-kit"
+		},
+		{
+			"folder-name": "PipeHat",
+			"display-name": "PipeHat",
+			"version": "2.5.1",
+			"npp-compatible-versions": "[8.3,]",
+			"id": "6ee762f0c34c47b854724ff3525352695dbc0d04db298d98d41aab19cf8728bc",
+			"repository": "https://github.com/iacsha/PipeHat-npp/releases/download/v2.5.1/PipeHat-v2.5.1-x64.zip",
+			"description": "HL7 v2.x message support. Syntax highlighting, hover tooltips with full field paths (PID-5.1), a dockable message tree down to subcomponents, structural validation, conformance profiles, compare views, pretty-print and PHI scrubbing. Optional MLLP send and listen, off by default and loopback-only unless enabled.",
+			"author": "Shawn Iachetta",
+			"homepage": "https://github.com/iacsha/PipeHat-npp"
+		},
+		{
 			"folder-name": "PlantUmlViewer",
 			"display-name": "PlantUML Viewer",
 			"version": "1.10.0.14",
@@ -1834,11 +2026,11 @@
 		{
 			"folder-name": "PreviewHTML",
 			"display-name": "Preview HTML",
-			"version": "1.4.8.0",
+			"version": "1.4.9.0",
 			"npp-compatible-versions": "[8.4,]",
 			"old-versions-compatibility": "[,1.3.3.1][,8.3.3]",
-			"id": "997699caa2cc75f5c71c8aba045221a1a96f5c5434a3aff406a3fb932ed02afd",
-			"repository": "https://github.com/rdipardo/npp_preview/releases/download/v1.4.8.0/PreviewHTML_v1.4.8.0_x64.zip",
+			"id": "db3e9c18b3a0c76fcb599c03904587f6216400bef248f2163267eea7898b5d76",
+			"repository": "https://github.com/rdipardo/npp_preview/releases/download/v1.4.9.0/PreviewHTML_v1.4.9.0_x64.zip",
 			"description": "Preview HTML files inside a WebView2 embedded browser, or preview Markdown, AsciiDoc, etc., rendered as HTML by an external program.",
 			"author": "Martijn Coppoolse",
 			"homepage": "https://github.com/rdipardo/npp_preview"
@@ -1893,9 +2085,9 @@
 		{
 			"folder-name": "RandomValuesNppPlugin",
 			"display-name": "Random Values",
-			"version": "0.3",
-			"id": "7d9c76ad7904de3ca9eed87c3b7dd83e35e14034769be9100e044b24b380b135",
-			"repository": "https://github.com/BdR76/RandomValuesNPP/releases/download/0.3/RandomValuesNppPlugin_x64.zip",
+			"version": "0.4",
+			"id": "428191ac54d61983da8f992bb2965f231e18fe7051c51215a22143fd32676761",
+			"repository": "https://github.com/BdR76/RandomValuesNPP/releases/download/0.4/RandomValuesNppPlugin_x64.zip",
 			"description": "Random values generator for passwords or test data. Generate single value string, int, decimal, datetime, guid or csv, xml, json, sql.",
 			"author": "Bas de Reuver",
 			"homepage": "https://github.com/BdR76/RandomValuesNPP/"
@@ -2182,10 +2374,10 @@
 		{
 			"folder-name": "SQLinFormNpp64",
 			"display-name": "SQLinForm",
-			"version": "26.4.7.1",
-			"id": "42d7b0358e8ec04eac17ca82fbc36baf82723603fc352d17ba81f142ce776696",
-			"repository": "https://www.sqlinform.com/npp/SQLinFormNpp64_26.4.7.zip",
-			"description": "Formats plain SQL, SQL embedded in program code, SQL snippets, and SQL statements with syntax errors.\r\nHas a powerful code folding feature and formats your SQL as you Type. Supports all major DB like Oracle, DB2, SQL Server, Teradata, Netezza, MySQL, Sybase, MS Access, etc. Incorporates its own multi-DB parser engine. No additional software required.",
+			"version": "26.11.22.1",
+			"id": "5b825c280d86e94d6695542c403584a086c4f87e406f45418ce895a5cf5e6513",
+			"repository": "https://www.sqlinform.com/npp/SQLinFormNpp64_261122.zip",
+			"description": "Formats and analyzes plain SQL, SQL embedded in program code, SQL snippets, and SQL statements with syntax errors.\r\nHas a powerful code folding feature and formats your SQL as you Type. Supports all major DB like Oracle, DB2, SQL Server, Teradata, Netezza, MySQL, Sybase, MS Access, etc. Incorporates its own multi-DB parser engine. No additional software required.",
 			"author": "Guido Thelen",
 			"homepage": "https://www.sqlinform.com"
 		},
@@ -2200,6 +2392,17 @@
 			"homepage": "https://github.com/shriprem/StayAwake_NPP_Plugin"
 		},
 		{
+			"folder-name": "StrikeLines",
+			"display-name": "StrikeLines",
+			"version": "2.0.0",
+			"npp-compatible-versions": "[8.3,]",
+			"id": "4a1def9b98f6727fcd89fbda9d70088fb67b34b3fc187e5d47e7640e82980f4c",
+			"repository": "https://github.com/dariusoh/StrikeLines/releases/download/v2.0.0/StrikeLines-2.0.0-x64.zip",
+			"description": "A clickable column left of the text strikes a line through (red line, grey text); click again to clear it. With several lines selected (a block, Ctrl pieces or an Alt column) one click toggles them all; the Toggle Strike command does the same from the keyboard. Strikes are kept per file, follow their lines as you edit, and come back after a restart. For to-do lists, checklists and notes.",
+			"author": "dariusoh",
+			"homepage": "https://github.com/dariusoh/StrikeLines"
+		},
+		{
 			"folder-name": "SurroundSelection",
 			"display-name": "SurroundSelection",
 			"version": "1.4.1",
@@ -2208,6 +2411,17 @@
 			"description": "Automatically surround the selection in quotes/brackets/parenthesis/etc.",
 			"author": "Justin Dailey",
 			"homepage": "https://github.com/dail8859/SurroundSelection"
+		},
+		{
+			"folder-name": "SvelteLexer",
+			"display-name": "Svelte",
+			"version": "0.4.1",
+			"npp-compatible-versions": "[8.4,]",
+			"id": "f4d822d59e53ec3f93856f5ac8c4ba8e6bd2bf5efa7be354b828026d48aade75",
+			"repository": "https://github.com/Razluhk/svelteplugin/releases/download/v0.4.1/SvelteLexer_x64.zip",
+			"description": "Syntax highlighting and folding for Svelte components (.svelte). Markup, Svelte blocks and expressions, the JavaScript/TypeScript of <script> and the CSS of <style> are each colored by their own rules. Light and dark colors.",
+			"author": "Razluhk",
+			"homepage": "https://github.com/Razluhk/svelteplugin"
 		},
 		{
 			"folder-name": "TagLEET",
@@ -2245,13 +2459,24 @@
 		{
 			"folder-name": "TCSyslogFinder",
 			"display-name": "TC Syslog Finder",
-			"version": "1.1.0",
+			"version": "1.2.0",
 			"npp-compatible-versions": "[8.0,]",
-			"id": "fbc35857fa65a657b388359bb2deb43c728e304f2ba75dd9be915ff55a03654c",
-			"repository": "https://github.com/bsagarzazu/npp-tc-syslog-finder/releases/download/v1.1.0/TCSyslogFinder_v1.1.0_x64.zip",
+			"id": "fbb9a01e251a19c8b624ae0f7ecbd9076112610f770d28b6bf7a637b3c1a02bc",
+			"repository": "https://github.com/bsagarzazu/npp-tc-syslog-finder/releases/download/v1.2.0/TCSyslogFinder_v1.2.0_x64.zip",
 			"description": "Instantly find and open the latest Teamcenter syslog in Notepad++.",
 			"author": "bsagarzazu",
 			"homepage": "https://github.com/bsagarzazu/npp-tc-syslog-finder"
+		},
+		{
+			"folder-name": "TextCompareLab",
+			"display-name": "TextCompareLab",
+			"version": "1.1.3.0",
+			"npp-compatible-versions": "[8.8.2,]",
+			"id": "9e2527c66f0653d1efba87f2184aeca323062a012adc0b078e653c85f681baab",
+			"repository": "https://github.com/TextCompareLab/npp-textcomparelab/releases/download/v1.1.3-beta/TextCompareLab-Npp-1.1.3-x64.zip",
+			"description": "Compare two open tabs line by line, with word-level highlights. Runs locally with no network access. Export as a unified patch file or an HTML report.",
+			"author": "TextCompareLab",
+			"homepage": "https://textcomparelab.com/notepad-plugin"
 		},
 		{
 			"folder-name": "TidyText",
@@ -2262,6 +2487,17 @@
 			"description": "Highlights and repairs non-printing and mis-encoded (mojibake) characters, including curly quotes, dashes, NBSP, zero-width spaces, BOM, and UTF-8-as-Latin-1 corruption. Also sends the current selection to ChatGPT, Claude, or Gemini via the clipboard and your default browser.",
 			"author": "gonzalu",
 			"homepage": "https://github.com/gonzalu/TidyText"
+		},
+		{
+			"folder-name": "TomlLint",
+			"display-name": "TOML Lint",
+			"version": "1.3.0",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "cfd9c409a211e994ea092b411b7314feda08065b4c0f6715a74f611b112344c7",
+			"repository": "https://github.com/dsy0007/TomlLint/releases/download/v1.3.0/TomlLint-1.3.0-x64.zip",
+			"description": "Offline TOML syntax checker and formatter. Real-time linting with inline errors and fix hints, TOML 1.0 strict mode, = alignment formatter, settings stored in TOML. English/Korean UI.",
+			"author": "dsy0007",
+			"homepage": "https://github.com/dsy0007/TomlLint"
 		},
 		{
 			"folder-name": "NppToolBucket",
@@ -2306,10 +2542,10 @@
 		{
 			"folder-name": "TroiaLens",
 			"display-name": "TroiaLens",
-			"version": "0.1.4.5",
+			"version": "0.1.4.8",
 			"npp-compatible-versions": "[8.4,]",
-			"id": "1848a52010185a86ae86e6c407bbde87a234542d0e5445edd2c5292aff4b54eb",
-			"repository": "https://github.com/ufukt51/TroiaLensPlugin/releases/download/v0.1.4.5/TroiaLens-0.1.4.5-x64.zip",
+			"id": "667d577dcb0d5fdeb6ed3a31ef12fe0775e45d8314f050abe62928a1c96c17f6",
+			"repository": "https://github.com/ufukt51/TroiaLensPlugin/releases/download/v0.1.4.8/TroiaLens-0.1.4.8-x64.zip",
 			"description": "[Requires .NET Framework 4.8 and Microsoft Edge WebView2 Runtime]\r\nAnalyzes Canias ERP Troia code execution trace files in a docked panel: summary, call tree, SQL analysis, repeated (N+1) calls, messages, errors and dump tables. Clicking a row moves the editor to that line. Adds syntax colouring for trace files.",
 			"author": "ufukt51",
 			"homepage": "https://github.com/ufukt51/TroiaLensPlugin"
@@ -2389,6 +2625,16 @@
 			"homepage": "https://github.com/Krazal/WebEdit"
 		},
 		{
+			"folder-name": "WheelZoom",
+			"display-name": "WheelZoom",
+			"version": "1.0.5",
+			"id": "e2195c77078fe5706877f18b62b124e7ecec41bc5841dc7e1656174172e1f1aa",
+			"repository": "https://github.com/mindworker/NppWheelZoom/releases/download/v1.0.5/WheelZoom_1.0.5_x64.zip",
+			"description": "Prevents accidental font size changes: if Ctrl is still held down (e.g. right after Ctrl+C / Ctrl+V) while turning the mouse wheel, the editor no longer zooms - Ctrl+Mouse wheel simply scrolls. Zoom with Alt+Mouse wheel instead.\r\nBoth behaviours can be toggled in the plugin menu. Menu in English or German, following the Notepad++ language.",
+			"author": "Mindworker",
+			"homepage": "https://github.com/mindworker/NppWheelZoom"
+		},
+		{
 			"folder-name": "XBrackets",
 			"display-name": "XBrackets Lite",
 			"version": "2.0.4",
@@ -2421,6 +2667,17 @@
 			"homepage": "https://github.com/morbac/xmltools"
 		},
 		{
+			"folder-name": "NppXmlTree",
+			"display-name": "XML Tree",
+			"version": "1.1.0",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "3ab4ac60859f19a47e52bf7e72bc381a84dcf8dd5793ac132de0c863b54637ac",
+			"repository": "https://github.com/FalcoNefasto/npp-xml-tree/releases/download/v1.1.0/NppXmlTree-x64.zip",
+			"description": "A tree panel for XML documents in Notepad++, replicating the XML tree workflow of FOXE. Elements and attributes on the left, kept in step with the text: click a row to jump to it, rename, delete, duplicate or add children and attributes from the tree (each edit a single Ctrl+Z), character references both ways, and a well-formedness check that lists what is not closed with its line number.",
+			"author": "FalcoNefasto",
+			"homepage": "https://github.com/FalcoNefasto/npp-xml-tree"
+		},
+		{
 			"folder-name": "xsvViewer",
 			"display-name": "xsvViewer++",
 			"version": "1.0.1.0",
@@ -2432,28 +2689,6 @@
 			"homepage": "https://github.com/mgalhu/xsvViewer"
 		},
 		{
-			"folder-name": "MermaidViewer",
-			"display-name": "Mermaid Viewer",
-			"version": "1.1.0",
-			"npp-compatible-versions": "[8.7,]",
-			"id": "6c1a9f0c3593791fb66e3c32b3b767e9a58594ee06fcd9711f39b27a9d28ed17",
-			"repository": "https://github.com/Lithe-Lab/MermaidViewerNpp/releases/download/v1.1.0/MermaidViewerForNPP_v1.1.0_x64.zip",
-			"description": "[Requires .NET Framework 4.8.1]\r\n\r\nThis plugin renders Markdown files and Mermaid diagrams.\r\nMermaid diagrams must be enclosed in a mermaid code block.\r\n\r\nInitial rendering may take some time when the plugin starts.",
-			"author": "Lithe-Lab",
-			"homepage": "https://github.com/Lithe-Lab/MermaidViewerNpp"
-		},
-		{
-			"folder-name": "NppFormatter",
-			"display-name": "NppFormatter",
-			"version": "0.4.0",
-			"npp-compatible-versions": "[8.9.6,]",
-			"id": "31a8b1da03e06463e5e2ccf8dceb9af9473cce722c9499b8a3a18c6d4dd506d4",
-			"repository": "https://github.com/oiltea94/npp-formatter/releases/download/v0.4.0/NppFormatter-0.4.0-x64-plugin-admin.zip",
-			"description": "Format with Prettier, Python with Ruff, or C/C++ with clang-format and project configuration. Optional Java, XML, PHP, SQL, Properties, TOML and Shell packages. Includes environment checks. Install clang-format for C/C++, Ruff for Python, or Node.js, Prettier and optional packages for Prettier languages.",
-			"author": "OILTEA",
-			"homepage": "https://github.com/oiltea94/npp-formatter"
-    },
-		{
 			"folder-name": "YamlProperties",
 			"display-name": "YamlProperties",
 			"version": "0.5.0",
@@ -2463,6 +2698,17 @@
 			"description": "Convert YAML and Java Properties in either direction. Supports selections, automatic format detection, optional key sorting and configurable new-tab or in-place output.",
 			"author": "OILTEA",
 			"homepage": "https://github.com/oiltea94/npp-yaml-properties"
+		},
+		{
+			"folder-name": "YangTreeView",
+			"display-name": "YANG Tree View",
+			"version": "1.2.1",
+			"npp-compatible-versions": "[8.0,]",
+			"id": "4decee48a1ed07a102e8ac7505ebd710a0dc9d671060fdb0e5d8b82614380c48",
+			"repository": "https://github.com/rogersacchelli/YangTreeView/releases/download/v1.2.1/YangTreeView-1.2.1-x64.zip",
+			"description": "Interactive, collapsible tree view of YANG modules (RFC 6020/7950) in a docked panel (WebView2) or your browser: containers, lists, choices, groupings inlined across imports and submodules, search, schema paths, types/keys/config badges, jump to source. NETCONF request builder (get, get-config, edit-config, rpc, action) for the selected node. Also installs YANG syntax highlighting. Native DLL, no Python needed.",
+			"author": "Roger Sacchelli",
+			"homepage": "https://github.com/rogersacchelli/YangTreeView"
 		}
 	]
 }
