@@ -1165,7 +1165,7 @@
 			"display-name": "MarkdownNative",
 			"version": "0.6.11",
 			"npp-compatible-versions": "[8.7,]",
-			"id": "28364f71c2fbdc3a7698c9dda6b95ee73080ad7e4517b64a3e9b4c43a14486b8",
+			"id": "583a97e5c117e2ce9157eaf8d416294911c1bc2399b88657805ba3a03f065d91",
 			"repository": "https://github.com/aaronnitmik/markdown_native/releases/download/v0.6.11/MarkdownNative-0.6.11-x64.zip",
 			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nLive Markdown preview with source highlighting, bidirectional scroll synchronization, incremental rendering, light and dark themes, tables, footnotes and emoji.",
 			"author": "aaronnitmik",
