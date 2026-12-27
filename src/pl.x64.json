@@ -1152,10 +1152,10 @@
 		{
 			"folder-name": "MarkdownTableEditor",
 			"display-name": "Markdown Table Editor",
-			"version": "11.2.0",
+			"version": "11.3.0",
 			"npp-compatible-versions": "[8.3.1,]",
-			"id": "7b6b859a552a04f291834b8d63516f00be4cafc9cd0d5f5ec6106c5a2770a6ce",
-			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.2.0/MarkdownTableEditor-11.2.0-x64-pluginadmin.zip",
+			"id": "e23667dc9be37c177384e6afa6f4b6774173d3ca15a3e7ea5e567a9b5219d468",
+			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.3.0/MarkdownTableEditor-11.3.0-x64-pluginadmin.zip",
 			"description": "Edits Markdown pipe tables as aligned text. Align, fit width, narrow or widen columns, navigate, insert, delete, move and sort rows or columns, convert CSV/TSV blocks, and insert new tables from Notepad++.",
 			"author": "Kreout",
 			"homepage": "https://github.com/krotname/NppMarkdownTableEditor"
