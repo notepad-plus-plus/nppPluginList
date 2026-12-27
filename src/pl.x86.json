@@ -4,17 +4,6 @@
 	"arch": "32",
 	"npp-plugins": [
 		{
-			"folder-name": "DictionarySearch",
-			"display-name": "Dictionary Search",
-			"version": "0.2.0",
-			"npp-compatible-versions": "[8.9.9.1,]",
-			"id": "2bca9b76c9ea158e7153379a2037a2d320c35e2969a08df77ca7f01a7c277c35",
-			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x86.zip",
-			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
-			"author": "Froliki-NN",
-			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
-		},
-		{
 			"folder-name": "3P",
 			"display-name": "3P - Progress Programmers Pal",
 			"version": "1.8.8",
@@ -437,6 +426,17 @@
 			"description": "PHP debugger (XDebug) which talks with the DBGP protocol. Transforms Notepad++ into a PHP IDE.",
 			"author": "Damjan Zobo Cvetko",
 			"homepage": "https://github.com/rdipardo/dbgpPlugin"
+		},
+		{
+			"folder-name": "DictionarySearch",
+			"display-name": "Dictionary Search",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "2bca9b76c9ea158e7153379a2037a2d320c35e2969a08df77ca7f01a7c277c35",
+			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x86.zip",
+			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
+			"author": "Froliki-NN",
+			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
 		},
 		{
 			"folder-name": "DiscordRPC",
@@ -1113,6 +1113,17 @@
 			"description": "Markdown preview panel next to the editor: GitHub style, Mermaid diagrams, dark theme, PDF export. Text can be edited in the preview too; the change goes into the Markdown source. Uses the Microsoft Edge WebView2 Runtime that is part of Windows 10/11.",
 			"author": "aideakit",
 			"homepage": "https://github.com/aideakit/mdnotepad"
+		},
+		{
+			"folder-name": "mdviewer",
+			"display-name": "mdviewer",
+			"version": "0.1.0.0",
+			"npp-compatible-versions": "[7.7,]",
+			"id": "becd6c9f5115d015e70970367754c9d03688b347649df5f59ca1a1dbe51fe3db",
+			"repository": "https://github.com/knico/mdviewer/releases/download/v0.1.0/mdviewer-0.1.0.0-x86.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nOffline Markdown preview in a docked panel with CommonMark/GFM tables, task lists, footnotes, syntax highlighting, KaTeX math and Mermaid diagrams. Bundled assets do not require a CDN.",
+			"author": "knico",
+			"homepage": "https://github.com/knico/mdviewer"
 		},
 		{
 			"folder-name": "MenuIcons",
@@ -2522,17 +2533,6 @@
 			"author": "OILTEA",
 			"homepage": "https://github.com/oiltea94/npp-yaml-properties"
 		},
-		{
-			"folder-name": "mdviewer",
-			"display-name": "mdviewer",
-			"version": "0.1.0.0",
-			"npp-compatible-versions": "[7.7,]",
-			"id": "becd6c9f5115d015e70970367754c9d03688b347649df5f59ca1a1dbe51fe3db",
-			"repository": "https://github.com/knico/mdviewer/releases/download/v0.1.0/mdviewer-0.1.0.0-x86.zip",
-			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nOffline Markdown preview in a docked panel with CommonMark/GFM tables, task lists, footnotes, syntax highlighting, KaTeX math and Mermaid diagrams. Bundled assets do not require a CDN.",
-			"author": "knico",
-			"homepage": "https://github.com/knico/mdviewer"
-   	},
 		{
 			"folder-name": "YangTreeView",
 			"display-name": "YANG Tree View",

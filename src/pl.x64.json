@@ -4,28 +4,6 @@
 	"arch": "64",
 	"npp-plugins": [
 		{
-			"folder-name": "DictionarySearch",
-			"display-name": "Dictionary Search",
-			"version": "0.2.0",
-			"npp-compatible-versions": "[8.9.9.1,]",
-			"id": "b52e575c29cc269bfe58cde0d10da27c0cecda80fdbda6bc314e5ab60be18f04",
-			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x64.zip",
-			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
-			"author": "Froliki-NN",
-			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
-		},
-		{
-			"folder-name": "JavaExecutor",
-			"display-name": "Java Executor",
-			"version": "1.0.2",
-			"npp-compatible-versions": "[8.4.3,]",
-			"id": "9013c842bcb13a454e3adfdf0c449b727bf019e5771377692c4697d4c2e15674",
-			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.2/JavaExecutor-v1.0.2-x64.zip",
-			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
-			"author": "its-xths",
-			"homepage": "https://github.com/its-xths/java-executor"
-		},
-		{
 			"folder-name": "3P",
 			"display-name": "3P - Progress Programmers Pal",
 			"version": "1.8.8",
@@ -533,6 +511,17 @@
 			"homepage": "https://github.com/chintan-dshel/deckcheck"
 		},
 		{
+			"folder-name": "DictionarySearch",
+			"display-name": "Dictionary Search",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "b52e575c29cc269bfe58cde0d10da27c0cecda80fdbda6bc314e5ab60be18f04",
+			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x64.zip",
+			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
+			"author": "Froliki-NN",
+			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
+		},
+		{
 			"folder-name": "DiscordRPC",
 			"display-name": "Discord Rich Presence",
 			"version": "2.1.711.1",
@@ -916,6 +905,17 @@
 			"description": "This plugin is a helper tool for Notepad++, inspired by the functionality of https://github.com/tomoki1207/vscode-input-sequence, providing similar capabilities within Notepad++.",
 			"author": "dasu88",
 			"homepage": "https://github.com/dasu88/NPPInputSequence"
+		},
+		{
+			"folder-name": "JavaExecutor",
+			"display-name": "Java Executor",
+			"version": "1.0.2",
+			"npp-compatible-versions": "[8.4.3,]",
+			"id": "9013c842bcb13a454e3adfdf0c449b727bf019e5771377692c4697d4c2e15674",
+			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.2/JavaExecutor-v1.0.2-x64.zip",
+			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
+			"author": "its-xths",
+			"homepage": "https://github.com/its-xths/java-executor"
 		},
 		{
 			"folder-name": "NppJavaPlugin",
