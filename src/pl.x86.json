@@ -1084,6 +1084,17 @@
 			"homepage": "https://github.com/rhyots/Markdown_with_Mermaid"
 		},
 		{
+			"folder-name": "MarkdownNative",
+			"display-name": "MarkdownNative",
+			"version": "0.6.11",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "57c38504d942867978ce1fd6364de80d4ce89b83b58d8e3ea495f33ecadc0ae9",
+			"repository": "https://github.com/aaronnitmik/markdown_native/releases/download/v0.6.11/MarkdownNative-0.6.11-x86.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nLive Markdown preview with source highlighting, bidirectional scroll synchronization, incremental rendering, light and dark themes, tables, footnotes and emoji.",
+			"author": "aaronnitmik",
+			"homepage": "https://github.com/aaronnitmik/markdown_native"
+		},
+		{
 			"folder-name": "MarkdownViewerPlusPlus",
 			"display-name": "MarkdownViewer++",
 			"version": "0.8.2",
