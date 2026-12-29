@@ -4,17 +4,6 @@
 	"arch": "64",
 	"npp-plugins": [
 		{
-			"folder-name": "JavaExecutor",
-			"display-name": "Java Executor",
-			"version": "1.0.3",
-			"npp-compatible-versions": "[8.4.3,]",
-			"id": "f78b6ac60e3597451757e2a70f643e879dae16582f16888b9e0735eb80af1aaa",
-			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.3/JavaExecutor-v1.0.3-x64.zip",
-			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
-			"author": "its-xths",
-			"homepage": "https://github.com/its-xths/java-executor"
-		},
-		{
 			"folder-name": "3P",
 			"display-name": "3P - Progress Programmers Pal",
 			"version": "1.8.8",
@@ -336,11 +325,11 @@
 		{
 			"folder-name": "ComparePlus",
 			"display-name": "ComparePlus",
-			"version": "3.0.0",
+			"version": "3.1.0",
 			"npp-compatible-versions": "[8.4.7,]",
 			"old-versions-compatibility": "[,1.0.0][8.4.2,8.4.6]",
-			"id": "ed6256afcddca5715d81c48d3d1d2f35f4533cfa238320cb21d9d69ce86b5572",
-			"repository": "https://github.com/pnedev/comparePlus/releases/download/cp_3.0.0/ComparePlus_cp_3.0.0_x64.zip",
+			"id": "d94b93f9fd09b7780caaa800bc1797ce8a151d6f6462ef7fd9129b70a0c4465b",
+			"repository": "https://github.com/pnedev/comparePlus/releases/download/cp_3.1.0/ComparePlus_cp_3.1.0_x64.zip",
 			"description": "Advanced compare tool based on the well-known Compare-plugin by Ty Landercasper and Jean-Sebastien Leroy.",
 			"author": "Pavel Nedev",
 			"homepage": "https://github.com/pnedev/comparePlus"
@@ -520,6 +509,17 @@
 			"description": "Checks LS-DYNA keyword decks (.k, .key) for structural mistakes across the whole model and its includes: dangling references, duplicate ids, bad values, include problems. Squiggles on the field, a findings panel with jump to the field. The checking engine is bundled: no Python needed.",
 			"author": "Chintan Shelat",
 			"homepage": "https://github.com/chintan-dshel/deckcheck"
+		},
+		{
+			"folder-name": "DictionarySearch",
+			"display-name": "Dictionary Search",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "b52e575c29cc269bfe58cde0d10da27c0cecda80fdbda6bc314e5ab60be18f04",
+			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x64.zip",
+			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
+			"author": "Froliki-NN",
+			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
 		},
 		{
 			"folder-name": "DiscordRPC",
@@ -907,6 +907,17 @@
 			"homepage": "https://github.com/dasu88/NPPInputSequence"
 		},
 		{
+			"folder-name": "JavaExecutor",
+			"display-name": "Java Executor",
+			"version": "1.0.3",
+			"npp-compatible-versions": "[8.4.3,]",
+			"id": "f78b6ac60e3597451757e2a70f643e879dae16582f16888b9e0735eb80af1aaa",
+			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.3/JavaExecutor-v1.0.3-x64.zip",
+			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
+			"author": "its-xths",
+			"homepage": "https://github.com/its-xths/java-executor"
+		},
+		{
 			"folder-name": "NppJavaPlugin",
 			"display-name": "Java Plugin",
 			"version": "0.4.1",
@@ -1132,10 +1143,10 @@
 		{
 			"folder-name": "NppMarkdownFeatures",
 			"display-name": "Markdown Features",
-			"version": "1.0.1",
-			"id": "85a329c7b99879b6f88582b6fa797bae1a814c5c19d961b958d7dcfa926b1dea",
-			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.0.1/NppMarkdownFeatures-v1.0.1-win-x64.zip",
-			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nAll-in-one Markdown plugin: rendered GitHub-flavored view with scroll sync, document outline panel, smart list and table editing, formatting commands, link tools and link checking, HTML export and copy, TOC generation, document cleanup, and live word count in the status bar.",
+			"version": "1.1.1",
+			"id": "5cf2c2f4c28c9c610c4d7c261d5b1eaac1388dbf0e1b83f47224ed7fadf1ca2b",
+			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.1.1/NppMarkdownFeatures-v1.1.1-win-x64.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nAll-in-one Markdown plugin: rendered GitHub-flavored view with Mermaid diagrams and scroll sync, document outline panel, smart list and table editing, formatting commands, link tools and link checking, HTML export and copy, TOC generation, document cleanup, and live word count in the status bar.",
 			"author": "0langa",
 			"homepage": "https://github.com/0langa/npp-markdown-features"
 		},
@@ -1152,10 +1163,10 @@
 		{
 			"folder-name": "MarkdownTableEditor",
 			"display-name": "Markdown Table Editor",
-			"version": "11.2.0",
+			"version": "11.3.0",
 			"npp-compatible-versions": "[8.3.1,]",
-			"id": "7b6b859a552a04f291834b8d63516f00be4cafc9cd0d5f5ec6106c5a2770a6ce",
-			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.2.0/MarkdownTableEditor-11.2.0-x64-pluginadmin.zip",
+			"id": "e23667dc9be37c177384e6afa6f4b6774173d3ca15a3e7ea5e567a9b5219d468",
+			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.3.0/MarkdownTableEditor-11.3.0-x64-pluginadmin.zip",
 			"description": "Edits Markdown pipe tables as aligned text. Align, fit width, narrow or widen columns, navigate, insert, delete, move and sort rows or columns, convert CSV/TSV blocks, and insert new tables from Notepad++.",
 			"author": "Kreout",
 			"homepage": "https://github.com/krotname/NppMarkdownTableEditor"
@@ -1172,6 +1183,17 @@
 			"homepage": "https://github.com/rhyots/Markdown_with_Mermaid"
 		},
 		{
+			"folder-name": "MarkdownNative",
+			"display-name": "MarkdownNative",
+			"version": "0.6.11",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "583a97e5c117e2ce9157eaf8d416294911c1bc2399b88657805ba3a03f065d91",
+			"repository": "https://github.com/aaronnitmik/markdown_native/releases/download/v0.6.11/MarkdownNative-0.6.11-x64.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nLive Markdown preview with source highlighting, bidirectional scroll synchronization, incremental rendering, light and dark themes, tables, footnotes and emoji.",
+			"author": "aaronnitmik",
+			"homepage": "https://github.com/aaronnitmik/markdown_native"
+		},
+		{
 			"folder-name": "MarkdownReader",
 			"display-name": "MarkdownReader",
 			"version": "0.1.0",
@@ -1181,6 +1203,17 @@
 			"description": "Markdown preview and reading mode for Notepad++. A live preview panel docks next to the editor, and reading mode renders the document in place of the editor. GitHub-flavored Markdown, syntax highlighting, Mermaid diagrams, scroll sync, and light/dark themes that follow Notepad++. Uses the Microsoft Edge WebView2 Runtime (built into Windows 11).",
 			"author": "Ryan Salinger",
 			"homepage": "https://github.com/rsalinger/NotepadPlusPlus-Markdown"
+		},
+		{
+			"folder-name": "MarkdownSeek",
+			"display-name": "MarkdownSeek",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.4.1,]",
+			"id": "a7e025700a552bc0baa4a360ba5f6e7a93ff743ead61564b4dbc344603e2e3f1",
+			"repository": "https://github.com/tawool83/MarkdownSeek/releases/download/v1.0.1/MarkdownSeek_1.0.1_x64.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nMarkdown preview with scroll sync, light/dark themes and HTML/PDF export, plus a search panel for a work folder: find documents by words, or by meaning with a local embedding model (Ollama, optional; documents stay on this PC). Korean and English UI.",
+			"author": "tawool83",
+			"homepage": "https://github.com/tawool83/MarkdownSeek"
 		},
 		{
 			"folder-name": "MarkLens",
@@ -1475,9 +1508,9 @@
 		{
 			"folder-name": "NppAStyle",
 			"display-name": "NppAStyle",
-			"version": "1.1.0",
-			"id": "a1f1327569b43c0f7ff73b5e3f6cf0734dba7b6ba69977bdd406ffc2d5196fa8",
-			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.0/NppAStyle-v1.1.0-x64.zip",
+			"version": "1.1.2",
+			"id": "77be5563b3603b20f65e846c419108d8fcf2003c3fb774f337a0ef5605be5f76",
+			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.2/NppAStyle-v1.1.2-x64.zip",
 			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
 			"author": "Andreas Reichart (original: YWX)",
 			"homepage": "https://github.com/andreasreichart/NppAStyle"
@@ -2446,6 +2479,17 @@
 			"homepage": "https://github.com/bsagarzazu/npp-tc-syslog-finder"
 		},
 		{
+			"folder-name": "TextCompareLab",
+			"display-name": "TextCompareLab",
+			"version": "1.1.3.0",
+			"npp-compatible-versions": "[8.8.2,]",
+			"id": "9e2527c66f0653d1efba87f2184aeca323062a012adc0b078e653c85f681baab",
+			"repository": "https://github.com/TextCompareLab/npp-textcomparelab/releases/download/v1.1.3-beta/TextCompareLab-Npp-1.1.3-x64.zip",
+			"description": "Compare two open tabs line by line, with word-level highlights. Runs locally with no network access. Export as a unified patch file or an HTML report.",
+			"author": "TextCompareLab",
+			"homepage": "https://textcomparelab.com/notepad-plugin"
+		},
+		{
 			"folder-name": "TidyText",
 			"display-name": "TidyText",
 			"version": "1.2.0.0",
@@ -2676,6 +2720,17 @@
 			"description": "Interactive, collapsible tree view of YANG modules (RFC 6020/7950) in a docked panel (WebView2) or your browser: containers, lists, choices, groupings inlined across imports and submodules, search, schema paths, types/keys/config badges, jump to source. NETCONF request builder (get, get-config, edit-config, rpc, action) for the selected node. Also installs YANG syntax highlighting. Native DLL, no Python needed.",
 			"author": "Roger Sacchelli",
 			"homepage": "https://github.com/rogersacchelli/YangTreeView"
+		},
+		{
+			"folder-name": "YesMarkdown",
+			"display-name": "YesMarkdown",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.4.1,]",
+			"id": "b97aa38967364c2545c21d94cc0246f77fd369aef700f7a399213307238cc195",
+			"repository": "https://github.com/woodlyer/YesMarkdown/releases/download/v1.0.1/YesMarkdown-1.0.1.0-x64.zip",
+			"description": "Modern offline-first Markdown preview and export plugin powered by WebView2, Markdig, bundled KaTeX math, and bundled Mermaid diagrams. Previews unsaved and extensionless files out of the box, supports local/relative/Base64/remote images, rich Ctrl+C and one-click code/image/formula copy (LaTeX & Word MathML), and exports to HTML (including self-contained Base64 HTML), Word (.docx with editable OMML equations or formulas-as-images), and PDF.",
+			"author": "woodlyer",
+			"homepage": "https://github.com/woodlyer/YesMarkdown"
 		}
 	]
 }
