@@ -4,6 +4,17 @@
 	"arch": "arm64",
 	"npp-plugins": [
 		{
+			"folder-name": "JavaExecutor",
+			"display-name": "Java Executor",
+			"version": "1.0.3",
+			"npp-compatible-versions": "[8.4.3,]",
+			"id": "076719d9b345b82afb2a16fe69340979fdbb89f8733b7ccd433d437aa3bef188",
+			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.3/JavaExecutor-v1.0.3-arm64.zip",
+			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
+			"author": "its-xths",
+			"homepage": "https://github.com/its-xths/java-executor"
+		},
+		{
 			"folder-name": "nppAutoDetectIndent",
 			"display-name": "Auto Detect Indention",
 			"version": "2.3",

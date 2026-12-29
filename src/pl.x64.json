@@ -6,10 +6,10 @@
 		{
 			"folder-name": "JavaExecutor",
 			"display-name": "Java Executor",
-			"version": "1.0.2",
+			"version": "1.0.3",
 			"npp-compatible-versions": "[8.4.3,]",
-			"id": "9013c842bcb13a454e3adfdf0c449b727bf019e5771377692c4697d4c2e15674",
-			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.2/JavaExecutor-v1.0.2-x64.zip",
+			"id": "f78b6ac60e3597451757e2a70f643e879dae16582f16888b9e0735eb80af1aaa",
+			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.3/JavaExecutor-v1.0.3-x64.zip",
 			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
 			"author": "its-xths",
 			"homepage": "https://github.com/its-xths/java-executor"
