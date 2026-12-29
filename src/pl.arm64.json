@@ -601,6 +601,16 @@
 			"homepage": "https://github.com/joshraphael/npp-rascript"
 		},
 		{
+			"folder-name": "ResMap2",
+			"display-name": "ResMap2",
+			"version": "0.1.1",
+			"id": "00ed7266512f986da7b5b783efd052a7af4cebd573dbd9ed93c1a722bf9b1d24",
+			"repository": "https://gitlab.com/geodesy-map/resmap2-plugin-npp/-/releases/v0.1.1/downloads/ResMap2-arm64.zip",
+			"description": "Opens the current LTOP calculation (.prn/.prnx) in ResMap2, in the web browser.",
+			"author": "Maxime Fourquaux",
+			"homepage": "https://gitlab.com/geodesy-map/resmap2-plugin-npp"
+		},
+		{
 			"folder-name": "RunMe",
 			"display-name": "RunMe",
 			"version": "1.6.1.0",

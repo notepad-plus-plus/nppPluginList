@@ -1964,6 +1964,16 @@
 			"homepage": "https://github.com/gurikbal/Remove_dup_lines"
 		},
 		{
+			"folder-name": "ResMap2",
+			"display-name": "ResMap2",
+			"version": "0.1.1",
+			"id": "a13b8d65febdc6592721757c9d0dbbab0c6d98d2c4ea02b110bd7d5a57f9b181",
+			"repository": "https://gitlab.com/geodesy-map/resmap2-plugin-npp/-/releases/v0.1.1/downloads/ResMap2-x86.zip",
+			"description": "Opens the current LTOP calculation (.prn/.prnx) in ResMap2, in the web browser.",
+			"author": "Maxime Fourquaux",
+			"homepage": "https://gitlab.com/geodesy-map/resmap2-plugin-npp"
+		},
+		{
 			"folder-name": "RestApiToText",
 			"display-name": "RestApiToText",
 			"version": "1.4.0.1",
