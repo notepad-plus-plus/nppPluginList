@@ -4,6 +4,17 @@
 	"arch": "32",
 	"npp-plugins": [
 		{
+			"folder-name": "JavaExecutor",
+			"display-name": "Java Executor",
+			"version": "1.0.3",
+			"npp-compatible-versions": "[8.4.3,]",
+			"id": "e5e2894df63793cf830334a680266b0e72fc6aa89bd5ecfe3e4357b020a5081d",
+			"repository": "https://github.com/its-xths/java-executor/releases/download/v1.0.3/JavaExecutor-v1.0.3-x86.zip",
+			"description": "Compile and run Java source files directly from Notepad++. Includes a native dockable console, interactive standard input, JDK configuration, launch arguments, Java templates, and automatic light/dark theme support.",
+			"author": "its-xths",
+			"homepage": "https://github.com/its-xths/java-executor"
+		},
+		{
 			"folder-name": "3P",
 			"display-name": "3P - Progress Programmers Pal",
 			"version": "1.8.8",
