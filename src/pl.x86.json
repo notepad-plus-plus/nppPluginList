@@ -277,11 +277,11 @@
 		{
 			"folder-name": "ComparePlus",
 			"display-name": "ComparePlus",
-			"version": "3.0.0",
+			"version": "3.1.0",
 			"npp-compatible-versions": "[8.4.7,]",
 			"old-versions-compatibility": "[,1.0.0][8.4.2,8.4.6]",
-			"id": "1cc78c495d81f6356dd989f9a33236e6f735672dc7556584944372163c259a6d",
-			"repository": "https://github.com/pnedev/comparePlus/releases/download/cp_3.0.0/ComparePlus_cp_3.0.0_Win32.zip",
+			"id": "f49df18c21a71f5ba1ab9ca3b74109bf02ca28dd94d17390d2b8feafb9e73bcd",
+			"repository": "https://github.com/pnedev/comparePlus/releases/download/cp_3.1.0/ComparePlus_cp_3.1.0_Win32.zip",
 			"description": "Advanced compare tool based on the well-known Compare-plugin by Ty Landercasper and Jean-Sebastien Leroy.",
 			"author": "Pavel Nedev",
 			"homepage": "https://github.com/pnedev/comparePlus"
@@ -437,6 +437,17 @@
 			"description": "PHP debugger (XDebug) which talks with the DBGP protocol. Transforms Notepad++ into a PHP IDE.",
 			"author": "Damjan Zobo Cvetko",
 			"homepage": "https://github.com/rdipardo/dbgpPlugin"
+		},
+		{
+			"folder-name": "DictionarySearch",
+			"display-name": "Dictionary Search",
+			"version": "0.2.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "2bca9b76c9ea158e7153379a2037a2d320c35e2969a08df77ca7f01a7c277c35",
+			"repository": "https://github.com/Froliki-NN/npp-dictionary-search/releases/download/v0.2.0/DictionarySearch-v0.2.0-x86.zip",
+			"description": "Find words and phrases from a user-supplied CSV dictionary in text and HTML source. Literal substring matching, optional case sensitivity and whitespace normalization, highlighting, navigation and TXT export. Local processing. Russian user interface; English and Russian documentation.",
+			"author": "Froliki-NN",
+			"homepage": "https://github.com/Froliki-NN/npp-dictionary-search"
 		},
 		{
 			"folder-name": "DiscordRPC",
@@ -1042,6 +1053,16 @@
 			"homepage": "https://github.com/Mahiron-hq/MahiMarkD-PlusPlus"
 		},
 		{
+			"folder-name": "NppMarkdownFeatures",
+			"display-name": "Markdown Features",
+			"version": "1.1.1",
+			"id": "9d5ff40c911d7449b9a6a2c1d4815076e0ba1b9ed61c05d5c190445c86d190bd",
+			"repository": "https://github.com/0langa/npp-markdown-features/releases/download/v1.1.1/NppMarkdownFeatures-v1.1.1-win-x86.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nAll-in-one Markdown plugin: rendered GitHub-flavored view with Mermaid diagrams and scroll sync, document outline panel, smart list and table editing, formatting commands, link tools and link checking, HTML export and copy, TOC generation, document cleanup, and live word count in the status bar.",
+			"author": "0langa",
+			"homepage": "https://github.com/0langa/npp-markdown-features"
+		},
+		{
 			"folder-name": "NppMarkdownPanel",
 			"display-name": "Markdown Panel",
 			"version": "0.9.3",
@@ -1054,10 +1075,10 @@
 		{
 			"folder-name": "MarkdownTableEditor",
 			"display-name": "Markdown Table Editor",
-			"version": "11.2.0",
+			"version": "11.3.0",
 			"npp-compatible-versions": "[7.5.9,]",
-			"id": "4e9a8384709f20ba7fa5fa750da5f4a64dcd18fd0af053a6a3c527b33500879d",
-			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.2.0/MarkdownTableEditor-11.2.0-x86-pluginadmin.zip",
+			"id": "a217f4ed97fea86fedd5e31a71630a9e34763aa8437f5c6136d5b076a528299c",
+			"repository": "https://github.com/krotname/NppMarkdownTableEditor/releases/download/v11.3.0/MarkdownTableEditor-11.3.0-x86-pluginadmin.zip",
 			"description": "Edits Markdown pipe tables as aligned text. Align, fit width, narrow or widen columns, navigate, insert, delete, move and sort rows or columns, convert CSV/TSV blocks, and insert new tables from Notepad++.",
 			"author": "Kreout",
 			"homepage": "https://github.com/krotname/NppMarkdownTableEditor"
@@ -1072,6 +1093,17 @@
 			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nLive Markdown preview with offline Mermaid diagrams, automatic opening for Markdown files, synchronized scrolling, navigation, light/dark themes and document zoom. Copy formatted content or export the document or selection to HTML, PDF and DOCX.",
 			"author": "Artyom Nikiforov (rhyots)",
 			"homepage": "https://github.com/rhyots/Markdown_with_Mermaid"
+		},
+		{
+			"folder-name": "MarkdownNative",
+			"display-name": "MarkdownNative",
+			"version": "0.6.11",
+			"npp-compatible-versions": "[8.7,]",
+			"id": "57c38504d942867978ce1fd6364de80d4ce89b83b58d8e3ea495f33ecadc0ae9",
+			"repository": "https://github.com/aaronnitmik/markdown_native/releases/download/v0.6.11/MarkdownNative-0.6.11-x86.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nLive Markdown preview with source highlighting, bidirectional scroll synchronization, incremental rendering, light and dark themes, tables, footnotes and emoji.",
+			"author": "aaronnitmik",
+			"homepage": "https://github.com/aaronnitmik/markdown_native"
 		},
 		{
 			"folder-name": "MarkdownViewerPlusPlus",
@@ -1092,6 +1124,17 @@
 			"description": "Markdown preview panel next to the editor: GitHub style, Mermaid diagrams, dark theme, PDF export. Text can be edited in the preview too; the change goes into the Markdown source. Uses the Microsoft Edge WebView2 Runtime that is part of Windows 10/11.",
 			"author": "aideakit",
 			"homepage": "https://github.com/aideakit/mdnotepad"
+		},
+		{
+			"folder-name": "mdviewer",
+			"display-name": "mdviewer",
+			"version": "0.1.0.0",
+			"npp-compatible-versions": "[7.7,]",
+			"id": "becd6c9f5115d015e70970367754c9d03688b347649df5f59ca1a1dbe51fe3db",
+			"repository": "https://github.com/knico/mdviewer/releases/download/v0.1.0/mdviewer-0.1.0.0-x86.zip",
+			"description": "[Requires Microsoft Edge WebView2 Runtime]\r\nOffline Markdown preview in a docked panel with CommonMark/GFM tables, task lists, footnotes, syntax highlighting, KaTeX math and Mermaid diagrams. Bundled assets do not require a CDN.",
+			"author": "knico",
+			"homepage": "https://github.com/knico/mdviewer"
 		},
 		{
 			"folder-name": "MenuIcons",
@@ -1342,9 +1385,9 @@
 		{
 			"folder-name": "NppAStyle",
 			"display-name": "NppAStyle",
-			"version": "1.1.0",
-			"id": "faeadc1514caf9e17dd6ddbefa5deb4cc00af76a45d4b08323981f8df46b706a",
-			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.0/NppAStyle-v1.1.0-Win32.zip",
+			"version": "1.1.2",
+			"id": "ff76375a7b3eaf3f5beab1f556d5411f075b70d6189e44789e870fad2057b0c3",
+			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.2/NppAStyle-v1.1.2-Win32.zip",
 			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
 			"author": "Andreas Reichart (original: YWX)",
 			"homepage": "https://github.com/andreasreichart/NppAStyle"
@@ -2511,6 +2554,17 @@
 			"description": "Interactive, collapsible tree view of YANG modules (RFC 6020/7950) in a docked panel (WebView2) or your browser: containers, lists, choices, groupings inlined across imports and submodules, search, schema paths, types/keys/config badges, jump to source. NETCONF request builder (get, get-config, edit-config, rpc, action) for the selected node. Also installs YANG syntax highlighting. Native DLL, no Python needed.",
 			"author": "Roger Sacchelli",
 			"homepage": "https://github.com/rogersacchelli/YangTreeView"
+		},
+		{
+			"folder-name": "YesMarkdown",
+			"display-name": "YesMarkdown",
+			"version": "1.0.1",
+			"npp-compatible-versions": "[8.4.1,]",
+			"id": "4b8b927387dfe926b4518a6927677433239d34c46c9801be03ffd2e0c82f03f6",
+			"repository": "https://github.com/woodlyer/YesMarkdown/releases/download/v1.0.1/YesMarkdown-1.0.1.0-x86.zip",
+			"description": "Modern offline-first Markdown preview and export plugin powered by WebView2, Markdig, bundled KaTeX math, and bundled Mermaid diagrams. Previews unsaved and extensionless files out of the box, supports local/relative/Base64/remote images, rich Ctrl+C and one-click code/image/formula copy (LaTeX & Word MathML), and exports to HTML (including self-contained Base64 HTML), Word (.docx with editable OMML equations or formulas-as-images), and PDF.",
+			"author": "woodlyer",
+			"homepage": "https://github.com/woodlyer/YesMarkdown"
 		},
 		{
 			"folder-name": "ZenCoding-Python",
