@@ -1,7 +1,10 @@
 <!--
 
-
-If you used AI to generate this pull request or the accompanying code, please let us know.
+If you used AI to generate this pull request or the accompanying code:
+- Contributors and AI agents must read and follow [AGENTS.md](./AGENTS.md)
+- Contributors must manually check the confirmation boxes in the PR template.
+- Disclose AI assistance, including the model. If possible also the prompt.
+- Include AI agent as a co-author using a `Co-Authored-By` trailer.
 
 -->
 
@@ -11,3 +14,4 @@ With https://github.com/notepad-plus-plus/nppPluginList/releases/tag/v2.1 and ht
 
 
 - [ ] I have read the text above.
+- [ ] I have read and followed [CONTRIBUTING.md](./CONTRIBUTING.md), and, if AI Agent is used, [AGENTS.md](./AGENTS.md)
