@@ -348,10 +348,10 @@
 		{
 			"folder-name": "CompressedFileViewer",
 			"display-name": "CompressedFileViewer",
-			"version": "5.1.1",
-			"id": "dad24388ca918bd275cbe856a7d0f92e8ae68724335db3d8a0b27048decfc42e",
-			"repository": "https://github.com/Pascal-Krenckel/CompressedFileViewer/releases/download/v5.1.1/CompressedFileViewerx64.zip",
-			"description": "[Requires .NET 8] A Notepad++ plugin for opening and saving files in GZip, BZip2, Brotli, XZ, or ZStd format. Enable the desired algorithms in the plugin settings after installation.",
+			"version": "6.0.1",
+			"id": "e5b024c5953faa7328f7ce0e6ce734dee880fd5b6084ac5b7c43f9e3f48a611e",
+			"repository": "https://github.com/Pascal-Krenckel/CompressedFileViewer/releases/download/v6.0.1/CompressedFileViewer_x64.zip",
+			"description": "[Requires .NET 10] A Notepad++ plugin for opening and saving files in GZip, BZip2, Brotli, XZ, or ZStd format. Enable the desired algorithms in the plugin settings after installation. If notepad++ doesn't start after installing, open a GitHub issue.",
 			"author": "Pascal Krenckel",
 			"homepage": "https://github.com/Pascal-Krenckel/CompressedFileViewer"
 		},
