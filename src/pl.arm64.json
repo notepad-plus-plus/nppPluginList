@@ -322,6 +322,17 @@
 			"homepage": "https://github.com/0langa/npp-markdown-features"
 		},
 		{
+			"folder-name": "NppInlineMarkdown",
+			"display-name": "Markdown Inline",
+			"version": "0.1.0",
+			"npp-compatible-versions": "[8.9.9.1,]",
+			"id": "6fb48c3531ede71cc8122fef7fb11272633abfb9374b99f7099860e1608c65f4",
+			"repository": "https://github.com/sungmen/NppInlineMarkdown/releases/download/v0.1.0/NppInlineMarkdown-0.1.0-arm64.zip",
+			"description": "Renders Markdown directly in the editor, without a preview pane. The Markdown source appears where the caret is, so you can edit as usual.\r\nHeadings, lists, task lists, callouts, footnotes, tables drawn as a grid, folding by heading, images, Mermaid diagrams and math (LaTeX). Follows CommonMark and GitHub Flavored Markdown.\r\nDiagrams, math and SVG images need the Microsoft Edge WebView2 Runtime.",
+			"author": "sungmen",
+			"homepage": "https://github.com/sungmen/NppInlineMarkdown"
+		},
+		{
 			"folder-name": "MarkdownTableEditor",
 			"display-name": "Markdown Table Editor",
 			"version": "11.3.0",
