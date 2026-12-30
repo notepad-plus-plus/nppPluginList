@@ -17,6 +17,9 @@ from win32api import GetFileVersionInfo, LOWORD, HIWORD, error as win32api_error
 api_url = os.environ.get('APPVEYOR_API_URL')
 has_error = False
 
+# Path to downloaded ZIP files
+CACHE_DIR = os.environ.get('PLUGIN_CACHE_DIR', '.cache')
+
 # Every run downloads the archive of every plugin in the list, so a single transient hiccup on any
 # entry - a dropped connection, a gateway timeout - fails the whole validation and hides the real
 # result. Retry those, and give up only when a host is genuinely unreachable.
@@ -59,6 +62,47 @@ def create_download_session():
     session.mount('https://', adapter)
     session.mount('http://', adapter)
     return session
+
+
+def fetch_plugin(session, plugin, arch):
+    plugin_data = None
+    response_code = -1
+    dl_path = unquote_url(plugin.get("repository"))
+    dl_file_name = f'{plugin.get("folder-name")}-{plugin.get("version")}.zip'
+    dl_file_path = os.path.join(CACHE_DIR, arch, dl_file_name)
+
+    # Look for ZIP in cache and try to validate checksum
+    is_cached = False
+    if os.path.exists(dl_file_path):
+        try:
+            with open(dl_file_path, 'rb') as content:
+                plugin_data = content.read()
+            chksum = sha256(plugin_data).hexdigest()
+            is_cached = (plugin.get("id").lower() == chksum.lower())
+        except IOError:
+            is_cached = False
+
+    if is_cached:
+        return (plugin_data, 200)
+
+    # No ZIP in cache, or checksum has changed -- download ZIP file
+    try:
+        response = session.get(dl_path, timeout=DOWNLOAD_TIMEOUT_SECONDS)
+        response_code = response.status_code
+        if response_code == 200:
+            plugin_data = response.content
+            try:
+                with open(dl_file_path, 'wb') as tmp:
+                    tmp.write(plugin_data)
+            except IOError:
+                plugin_data = None
+                response_code = -1
+    except requests.exceptions.RequestException as e:
+        post_error(f'{plugin.get("display-name")}: {str(e)}')
+        plugin_data = None
+        response_code = -1
+
+    return (plugin_data, response_code)
 
 
 def post_error(message):
@@ -201,6 +245,9 @@ def parse(filename):
     displaynames = []
     repositories = []
 
+    if not os.path.exists(os.path.join(CACHE_DIR, provided_architecture)):
+        os.makedirs(os.path.join(CACHE_DIR, provided_architecture), exist_ok=True)
+
     if os.path.exists("./" + provided_architecture):
         shutil.rmtree("./" + provided_architecture, True)
 
@@ -224,28 +271,21 @@ def parse(filename):
         else:
             print(f' *** {"; ".join(compatibility_messages)} ***')
 
-        try:
-            response = download_session.get(
-                unquote_url(plugin["repository"]),
-                timeout=DOWNLOAD_TIMEOUT_SECONDS,
-            )
-        except requests.exceptions.RequestException as e:
-            post_error(f'{plugin["display-name"]}: {str(e)}')
-            continue
+        plugin_data, status_code = fetch_plugin(download_session, plugin, provided_architecture)
 
-        if response.status_code != 200:
-            post_error(f'{plugin["display-name"]}: failed to download plugin. Returned code {response.status_code}.')
+        if status_code != 200:
+            post_error(f'{plugin["display-name"]}: failed to download plugin. Returned code {status_code}.')
             continue
 
         # Calculate the hash and compare it with the expected value
-        hash = sha256(response.content).hexdigest()
+        hash = sha256(plugin_data).hexdigest()
         if plugin["id"].lower() != hash.lower():
             post_error(f'{plugin["display-name"]}: Invalid hash. Got {hash.lower()} but expected {plugin["id"]}.')
             continue
 
         # Ensure it is a valid zip file
         try:
-            zip = zipfile.ZipFile(io.BytesIO(response.content))
+            zip = zipfile.ZipFile(io.BytesIO(plugin_data))
         except zipfile.BadZipFile as e:
             post_error(f'{plugin["display-name"]}: Invalid zip file.')
             continue
