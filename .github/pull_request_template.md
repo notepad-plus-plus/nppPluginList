@@ -14,4 +14,4 @@ With https://github.com/notepad-plus-plus/nppPluginList/releases/tag/v2.1 and ht
 
 
 - [ ] I have read the text above.
-- [ ] I have read and followed [CONTRIBUTING.md](./CONTRIBUTING.md), and, if AI Agent is used, [AGENTS.md](./AGENTS.md)
+- [ ] I have read and followed [CONTRIBUTING.md](https://github.com/notepad-plus-plus/nppPluginList/blob/master/CONTRIBUTING.md), and, if AI Agent is used, [AGENTS.md](https://github.com/notepad-plus-plus/nppPluginList/blob/master/AGENTS.md)
