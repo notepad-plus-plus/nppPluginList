@@ -2734,11 +2734,11 @@
 		{
 			"folder-name": "YesMarkdown",
 			"display-name": "YesMarkdown",
-			"version": "1.0.1",
+			"version": "1.0.2",
 			"npp-compatible-versions": "[8.4.1,]",
-			"id": "b97aa38967364c2545c21d94cc0246f77fd369aef700f7a399213307238cc195",
-			"repository": "https://github.com/woodlyer/YesMarkdown/releases/download/v1.0.1/YesMarkdown-1.0.1.0-x64.zip",
-			"description": "Modern offline-first Markdown preview and export plugin powered by WebView2, Markdig, bundled KaTeX math, and bundled Mermaid diagrams. Previews unsaved and extensionless files out of the box, supports local/relative/Base64/remote images, rich Ctrl+C and one-click code/image/formula copy (LaTeX & Word MathML), and exports to HTML (including self-contained Base64 HTML), Word (.docx with editable OMML equations or formulas-as-images), and PDF.",
+			"id": "0809ded4a228837ec74155843250b14e427da50fd9843da8678c4fd1c3059681",
+			"repository": "https://github.com/woodlyer/YesMarkdown/releases/download/v1.0.2/YesMarkdown-1.0.2.0-x64.zip",
+			"description": "Modern offline-first Markdown preview and export plugin powered by WebView2, Markdig, bundled KaTeX math, Mermaid 13 diagrams, and highlight.js syntax highlighting (40+ languages, GitHub Light/Dark). Previews unsaved and extensionless files out of the box, supports local/relative/Base64/remote images, lightbox zoom and right-click menus, rich Ctrl+C/Ctrl+A (excluding outline), one-click code/image/formula copy (LaTeX & Word MathML), and exports to HTML, Word (.docx), and PDF.",
 			"author": "woodlyer",
 			"homepage": "https://github.com/woodlyer/YesMarkdown"
 		}
